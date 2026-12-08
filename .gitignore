@@ -1,0 +1,40 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+.pdm-python
+
+# Local environment and credentials
+.env
+.env.*
+*.key
+*.pem
+
+# AtlasKV Hugging Face cache
+AtlasKV/dataset_generation/your_cache_dir/
+
+# AtlasKV training and experiment output
+wandb/
+outputs/
+checkpoints/
+experiments/output/
+experiments/outputs/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local archives and downloads
+/raw_data.rar
+/output.rar
