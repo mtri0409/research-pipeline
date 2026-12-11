@@ -13,16 +13,40 @@ dist/
 *.egg-info/
 .pdm-python
 
+# Node.js
+node_modules/
+.output/
+.tanstack/
+.vite/
+
 # Local environment and credentials
 .env
 .env.*
+!.env.example
 *.key
 *.pem
 
 # AtlasKV Hugging Face cache
-AtlasKV/dataset_generation/your_cache_dir/
+/AtlasKV/dataset_generation/your_cache_dir/
 
-# AtlasKV training and experiment output
+# AtlasKV test data
+/AtlasKV/test_data/
+
+# Research datasets and generated outputs
+/research/raw_data/
+/research/output/
+
+# AI models and embeddings
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.gguf
+*.onnx
+
+# Training and experiment output
 wandb/
 outputs/
 checkpoints/
@@ -35,6 +59,16 @@ experiments/outputs/
 .DS_Store
 Thumbs.db
 
-# Local archives and downloads
-/raw_data.rar
-/output.rar
+# Local PDFs and compressed archives
+*.[pP][dD][fF]
+*.[zZ][iI][pP]
+*.[rR][aA][rR]
+*.7[zZ]
+*.[tT][aA][rR]
+*.[gG][zZ]
+*.[tT][gG][zZ]
+*.[bB][zZ]2
+*.[tT][bB][zZ]2
+*.[xX][zZ]
+*.[tT][xX][zZ]
+*.[zZ][sS][tT]

@@ -1,0 +1,28 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local model cache
+/dataset_generation/your_cache_dir/
+
+# Training and experiment output
+/wandb/
+/outputs/
+/checkpoints/
+/experiments/output/
+/experiments/outputs/
+
+# Local environment
+.env
+.env.*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
