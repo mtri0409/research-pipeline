@@ -83,12 +83,12 @@ Script ghi `semantic_chunks.json` vào thư mục bài.
 
 ## Nạp semantic chunks vào PostgreSQL
 
-Chạy từ thư mục gốc repo với Python 3.10+, Ollama đang chạy và PostgreSQL đã được migrate bằng Drizzle. Xem [cấu hình PostgreSQL](../database/README.md#khởi-động-và-migration).
+Chạy từ thư mục gốc repo với Python 3.10+, Ollama đang chạy và PostgreSQL đã được migrate bằng Drizzle. Xem [cấu hình PostgreSQL](../rag/README.md#khởi-động-và-migration).
 
 ```powershell
 python -m pip install "psycopg[binary]>=3.2,<4" "python-dotenv>=1,<2"
 ollama pull qwen3-embedding:0.6b
-python database/check_model.py --expect 1024
+python rag/scripts/check_model.py --expect 1024
 ```
 
 Script đọc `.env` ở gốc repo và ưu tiên biến đã có trong môi trường.
@@ -163,16 +163,16 @@ ROLLBACK;
 Chạy từ thư mục gốc repo với Node.js 22.6+, PostgreSQL đã nạp semantic chunks và Ollama có `qwen3-embedding:0.6b` cùng `qwen3:4b`. CLI đọc `DATABASE_URL` và `OLLAMA_HOST` từ môi trường hoặc `.env`. Có thể đặt `OLLAMA_CHAT_MODEL` để chọn model sinh câu trả lời. Model embedding dùng digest khai báo trong schema.
 
 ```powershell
-node --experimental-strip-types database/rag-cli.ts
+node --experimental-strip-types rag/src/cli/rag-cli.ts
 ```
 
 Gõ câu hỏi khi hiện `Bạn:` và nhấn Enter. CLI hiển thị câu trả lời cùng trích dẫn rồi chờ câu hỏi tiếp theo. Mỗi câu được truy xuất độc lập. Nhập `/exit` để thoát. Nếu cần kết quả JSON, truyền câu hỏi trực tiếp trong lệnh.
 
 ```powershell
-npm.cmd --prefix database ci
-npm.cmd --prefix database run rag -- --search-only "What did Bacillus probiotics change in water quality for whiteleg shrimp?"
-npm.cmd --prefix database run rag -- "Bacillus ảnh hưởng thế nào đến chất lượng nước nuôi tôm thẻ chân trắng?"
-npm.cmd --prefix database run rag -- --debug "Bacillus ảnh hưởng thế nào đến chất lượng nước nuôi tôm thẻ chân trắng?"
+npm.cmd --prefix rag ci
+npm.cmd --prefix rag run rag -- --search-only "What did Bacillus probiotics change in water quality for whiteleg shrimp?"
+npm.cmd --prefix rag run rag -- "Bacillus ảnh hưởng thế nào đến chất lượng nước nuôi tôm thẻ chân trắng?"
+npm.cmd --prefix rag run rag -- --debug "Bacillus ảnh hưởng thế nào đến chất lượng nước nuôi tôm thẻ chân trắng?"
 ```
 
 Model chat nhận diện ngôn ngữ và tạo các cụm từ khóa tiếng Anh cho index full-text dùng cấu hình `english`. Nhánh vector luôn embedding câu hỏi gốc, kèm chỉ dẫn truy xuất của Qwen. Nếu bước xử lý từ khóa thất bại, CLI báo trên stderr và dùng từ trong câu hỏi gốc. Có thể truyền `--keywords "whiteleg shrimp water quality"` để thử bộ từ khóa thủ công. [PostgreSQL Full Text Search](https://www.postgresql.org/docs/16/textsearch-controls.html) · [Qwen3-Embedding](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B)
@@ -180,14 +180,14 @@ Model chat nhận diện ngôn ngữ và tạo các cụm từ khóa tiếng Anh
 `--search-only` in tối đa sáu kết quả hợp nhất và dừng trước khi sinh câu trả lời. Lệnh này vẫn xử lý từ khóa tự động. Mỗi lượt chạy với `--debug` lưu câu hỏi, từ khóa, thứ hạng từng nhánh, điểm RRF, các chunk đưa vào LLM và được trích dẫn, cùng thời gian từng bước vào `debug/<uuid>/trace.json` ở gốc repo. CLI in đường dẫn file ra stderr và kết quả JSON ra stdout.
 
 ```powershell
-node --experimental-strip-types database/rag-cli.ts --debug "Bacillus ảnh hưởng thế nào đến chất lượng nước nuôi tôm thẻ chân trắng?"
+node --experimental-strip-types rag/src/cli/rag-cli.ts --debug "Bacillus ảnh hưởng thế nào đến chất lượng nước nuôi tôm thẻ chân trắng?"
 ```
 
 PostgreSQL lấy tối đa 30 ứng viên full-text qua `search_vector` và `ts_rank_cd`, cùng 12 ứng viên vector theo cosine distance. Giới hạn 12 giúp planner chọn partial HNSW trên corpus hiện tại. Hai danh sách được gộp theo Reciprocal Rank Fusion (RRF, `k=60`). [pgvector Hybrid Search](https://github.com/pgvector/pgvector#hybrid-search)
 
 RAG yêu cầu ít nhất một ứng viên có cosine similarity từ 0,30 trước khi gọi model chat. Đây là ngưỡng khởi đầu dựa trên các truy vấn thử của corpus hiện tại.
 
-Prompt trong [rag-prompt.ts](../database/rag-prompt.ts) yêu cầu nêu kết quả cụ thể, số liệu, đơn vị và điều kiện thí nghiệm. LLM chọn ID đoạn trích, còn CLI lấy nguyên văn và metadata nguồn. Context dùng ngân sách token theo tokenizer của model Qwen trên Ollama, chừa dung lượng cho prompt hệ thống và câu trả lời. JSON trả `findings` cùng trích dẫn, DOI, file, trang và ID chunk. Khi evidence chưa đủ, kết quả có `status: "insufficient_evidence"`. [Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)
+Prompt trong [rag-prompt.ts](../rag/src/server/rag/rag-prompt.ts) yêu cầu nêu kết quả cụ thể, số liệu, đơn vị và điều kiện thí nghiệm. LLM chọn ID đoạn trích, còn CLI lấy nguyên văn và metadata nguồn. Context dùng ngân sách token theo tokenizer của model Qwen trên Ollama, chừa dung lượng cho prompt hệ thống và câu trả lời. JSON trả `findings` cùng trích dẫn, DOI, file, trang và ID chunk. Khi evidence chưa đủ, kết quả có `status: "insufficient_evidence"`. [Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)
 
 ### Báo cáo đánh giá RAG
 

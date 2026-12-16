@@ -1,6 +1,35 @@
-# Cơ sở dữ liệu RAG
+# Pipeline RAG
 
 Chạy các lệnh từ thư mục gốc repository. Cần Docker Compose, Node.js 22 và Python 3.10 trở lên.
+
+[Báo cáo kỹ thuật pipeline RAG](docs/bao-cao-pipeline.md) mô tả luồng xử lý câu hỏi và nhiệm vụ từng tệp.
+
+- `src/server/rag/` chứa Hybrid Search, Context Selection, Generation, validator và schema PostgreSQL.
+- `src/cli/` chứa CLI và phiên chat terminal.
+- `src/routes/`, `src/components/` và `src/shared/` chứa giao diện TanStack Start và kiểu dữ liệu dùng chung.
+- `docs/` chứa báo cáo kỹ thuật pipeline.
+- `drizzle/` chứa migration và metadata của Drizzle.
+- `scripts/` chứa công cụ kiểm tra model embedding.
+
+Chạy CLI và xác minh bộ benchmark final 50 câu từ thư mục gốc.
+
+```sh
+npm --prefix rag run rag
+python -B outputs/rag-final-three-models-20261216/validate.py
+```
+
+[Báo cáo benchmark final](../outputs/rag-final-three-models-20261216/report.md) đi cùng dữ liệu gốc và công cụ kiểm tra.
+
+## Giao diện web
+
+TanStack Start, React, Tailwind CSS, shadcn/ui và AI Elements nằm trong `src/routes` và `src/components`. CLI và API `/api/chat` dùng chung `src/server/rag/rag-service.ts`, không gọi subprocess.
+
+```sh
+docker compose up -d --wait
+npm --prefix rag run dev
+```
+
+Mở `http://127.0.0.1:3000`. Trang `/chat` gọi pipeline RAG thật và chỉ dùng Puter · DeepSeek cho bước generation. `/benchmark` là giao diện so sánh ba provider Ollama, OpenRouter và Puter nhưng chưa kết nối backend benchmark. `/knowledge` hiện chỉ là giao diện chọn PDF và chưa tải lên hay xử lý tài liệu. Chạy `npm --prefix rag run typecheck` và `npm --prefix rag run build` để kiểm tra.
 
 ## Khởi động và migration
 
@@ -9,16 +38,16 @@ Chạy các lệnh từ thư mục gốc repository. Cần Docker Compose, Node.
 
 ```sh
 ollama pull qwen3-embedding:0.6b
-python database/check_model.py --expect 1024
+python rag/scripts/check_model.py --expect 1024
 docker compose up -d --wait
-npm --prefix database ci
-npm --prefix database run db:migrate
+npm --prefix rag ci
+npm --prefix rag run db:migrate
 docker compose stop
 ```
 
 PostgreSQL lắng nghe cổng công bố trên loopback máy chủ. Container cùng mạng Compose có thể kết nối qua `postgres:5432`. `docker compose down` gỡ container và mạng, giữ volume `rag_postgres`. Compose không nạp `DATABASE_URL` vào shell. Export biến này khi chạy Python hoặc ứng dụng TypeScript. Drizzle Kit tự đọc `.env` ở gốc, ưu tiên biến đã export.
 
-`schema.ts` định nghĩa bảng, cột, constraint và index. Để thay đổi schema, sửa file này, chạy `npm --prefix database run db:generate -- --name <ten>`, xem SQL sinh ra và lưu migration cùng thư mục `drizzle/meta` vào Git. Migration SQL tùy chỉnh quản lý extension và trigger. Drizzle Kit ghi lịch sử migration trong schema `drizzle`.
+`src/server/rag/schema.ts` định nghĩa bảng, cột, constraint và index. Để thay đổi schema, sửa file này, chạy `npm --prefix rag run db:generate -- --name <ten>`, xem SQL sinh ra và lưu migration cùng thư mục `drizzle/meta` vào Git. Migration SQL tùy chỉnh quản lý extension và trigger. Drizzle Kit ghi lịch sử migration trong schema `drizzle`.
 
 ## Schema
 
@@ -105,7 +134,7 @@ with psycopg.connect(os.environ["DATABASE_URL"]) as conn:
 
 Psycopg commit khi thoát context thành công và rollback khi có ngoại lệ. Khi ghi embedding đã tính trước, khóa dòng chunk bằng `SELECT ... FOR UPDATE` và xác nhận nội dung vẫn khớp với nội dung dùng để tính vector trước khi ghi trong cùng transaction.
 
-TypeScript dùng `postgres` và `drizzle-orm` trong mã phía server của TanStack Start. Có thể dùng các export bảng từ `database/schema.ts`.
+TypeScript dùng `postgres` và `drizzle-orm` trong mã phía server của TanStack Start. Có thể dùng các export bảng từ `rag/src/server/rag/schema.ts`.
 
 ```ts
 import { sql } from "drizzle-orm";

@@ -6,7 +6,7 @@ config({ path: fileURLToPath(new URL("../.env", import.meta.url)) });
 
 export default defineConfig({
   dialect: "postgresql",
-  schema: "./schema.ts",
+  schema: "./src/server/rag/schema.ts",
   out: "./drizzle",
   dbCredentials: { url: process.env.DATABASE_URL ?? "" },
 });

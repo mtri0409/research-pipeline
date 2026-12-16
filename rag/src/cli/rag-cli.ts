@@ -4,13 +4,10 @@ import { createInterface } from "node:readline";
 import { parseArgs } from "node:util";
 import { fileURLToPath } from "node:url";
 import { DrizzleQueryError } from "drizzle-orm/errors";
-import { drizzle } from "drizzle-orm/postgres-js";
-import postgres from "postgres";
-import { generateAnswers, hybridSearch, searchHit, type GenerationTrace, type RagAnswer } from "./rag.ts";
-import { embeddingModel } from "./schema.ts";
-import { coverageRetrieval } from "./rag-retrieval.ts";
-import { loadEnvironment } from "./environment.ts";
-import { openRouterBackend, puterBackend } from "./remote-generation.ts";
+import { searchHit, type GenerationTrace, type RagAnswer } from "../server/rag/rag.ts";
+import { embeddingModel } from "../server/rag/schema.ts";
+import { coverageRetrieval } from "../server/rag/rag-retrieval.ts";
+import { createRagService } from "../server/rag/rag-service.ts";
 
 async function main() {
   const { values, positionals } = parseArgs({
@@ -21,30 +18,18 @@ async function main() {
     },
   });
   if (values.help) {
-    console.log('node --experimental-strip-types database/rag-cli.ts [--search-only] [--debug] [--rerank] [--keywords "English terms"] ["Question"]');
+    console.log('node --experimental-strip-types rag/src/cli/rag-cli.ts [--search-only] [--debug] [--rerank] [--keywords "English terms"] ["Question"]');
     console.log("Bỏ đối số câu hỏi để mở phiên chat. Nhập /exit để thoát.");
     return;
   }
   const question = positionals.join(" ").trim();
-  const env = loadEnvironment();
-  const url = env("DATABASE_URL");
-  if (!url) throw new Error("Set DATABASE_URL in the environment or the repository .env file");
-  const ollama = {
-    host: env("OLLAMA_HOST") || "http://127.0.0.1:11434",
-    chatModel: env("OLLAMA_CHAT_MODEL") || "qwen3:4b",
-  };
-  const remotes = [
-    openRouterBackend(env("OPENROUTER_API_KEY")),
-    puterBackend(env("PUTER_AUTH_TOKEN"), env("PUTER_MODEL")),
-  ];
   const notices: string[] = [];
-  const client = postgres(url, { max: 1, connect_timeout: 5, onnotice: (notice) => notices.push(notice.message) });
-  const db = drizzle(client);
+  const service = createRagService((notice) => notices.push(notice.message));
 
   async function answer(input: string, interactive: boolean) {
     const started = performance.now();
     notices.length = 0;
-    const search = await hybridSearch(db, ollama, input, {
+    const search = await service.search(input, {
       keywords: values.keywords, rankingPolicy: values.rerank ? coverageRetrieval : undefined,
     });
     if (search.queryPlan.warning && !values.debug) console.error(search.queryPlan.warning);
@@ -54,7 +39,7 @@ async function main() {
       if (values["search-only"]) {
         console.log(JSON.stringify(search.passages.slice(0, 6).map(searchHit), null, 2));
       } else {
-        const answers = await generateAnswers(ollama, remotes, input, search.passages, { language: search.queryPlan.language }, traces);
+        const answers = await service.generate(input, search, traces);
         if (interactive) {
           for (const result of answers) {
             console.log(`\n${result.model}`);
@@ -68,7 +53,7 @@ async function main() {
       }
     } finally {
       if (values.debug) {
-        const directory = new URL(`../debug/${randomUUID()}/`, import.meta.url);
+        const directory = new URL(`../../../debug/${randomUUID()}/`, import.meta.url);
         const traceFile = new URL("trace.json", directory);
         const diagnostics = {
           question: input, queryPlan: search.queryPlan, embeddingModel, notices,
@@ -76,10 +61,7 @@ async function main() {
           vector: search.vector, lexical: search.lexical, fused: search.passages.map(searchHit),
           context: qwenTrace.context ?? [], cited: qwenTrace.cited ?? [], reason: qwenTrace.reason,
           contextBudget: qwenTrace.contextBudget, contextSkipped: qwenTrace.contextSkipped,
-          generation: [
-            { provider: "Ollama", model: ollama.chatModel, ...modelDiagnostics(qwenTrace) },
-            ...remotes.map(({ name, model }) => ({ provider: name, model, ...modelDiagnostics(traces[name]) })),
-          ],
+          generation: service.models.map(({ name, model }) => ({ provider: name, model, ...modelDiagnostics(traces[name]) })),
           timings: {
             ...search.timings, contextMs: qwenTrace.contextMs ?? 0, generationMs: qwenTrace.generationMs ?? 0,
             totalMs: performance.now() - started,
@@ -119,7 +101,7 @@ async function main() {
       chat.close();
     }
   } finally {
-    await client.end();
+    await service.close();
   }
 }
 
