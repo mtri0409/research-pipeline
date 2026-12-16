@@ -13,11 +13,10 @@ python database/check_model.py --expect 1024
 docker compose up -d --wait
 npm --prefix database ci
 npm --prefix database run db:migrate
-npm --prefix database run db:smoke
 docker compose stop
 ```
 
-PostgreSQL lắng nghe cổng công bố trên loopback máy chủ. Container cùng mạng Compose có thể kết nối qua `postgres:5432`. `docker compose down` gỡ container và mạng, giữ volume `rag_postgres`. Compose không nạp `DATABASE_URL` vào shell. Export biến này khi chạy Python hoặc ứng dụng TypeScript. Drizzle Kit và smoke test tự đọc `.env` ở gốc, ưu tiên biến đã export.
+PostgreSQL lắng nghe cổng công bố trên loopback máy chủ. Container cùng mạng Compose có thể kết nối qua `postgres:5432`. `docker compose down` gỡ container và mạng, giữ volume `rag_postgres`. Compose không nạp `DATABASE_URL` vào shell. Export biến này khi chạy Python hoặc ứng dụng TypeScript. Drizzle Kit tự đọc `.env` ở gốc, ưu tiên biến đã export.
 
 `schema.ts` định nghĩa bảng, cột, constraint và index. Để thay đổi schema, sửa file này, chạy `npm --prefix database run db:generate -- --name <ten>`, xem SQL sinh ra và lưu migration cùng thư mục `drizzle/meta` vào Git. Migration SQL tùy chỉnh quản lý extension và trigger. Drizzle Kit ghi lịch sử migration trong schema `drizzle`.
 
@@ -124,11 +123,7 @@ try {
 }
 ```
 
-## Smoke test
-
-`db:smoke` dùng dữ liệu giả lập với định danh riêng trong transaction rollback. Test kiểm tra catalog và các index bắt buộc, uniqueness, FK, check constraints, cascade, timestamp khi ghi SQL trực tiếp, việc xóa vector cũ, full-text, cosine và exact baseline. Test in `EXPLAIN (ANALYZE, BUFFERS)` theo cấu hình planner thực tế.
-
-### Kết quả kiểm tra
+## Kết quả kiểm tra
 
 Trong lần xác minh cấu hình Nomic ban đầu, PostgreSQL từ image `pgvector/pgvector:0.8.1-pg16` đạt trạng thái healthy trên project Compose cô lập. Ollama trả 768 chiều từ `/api/embed`, với digest của Nomic trong migration `0001_rag_schema`. Drizzle Kit kiểm tra migration thành công và chạy được hai lần liên tiếp. Psycopg 3 và TypeScript/Drizzle kết nối được cùng database. Sau khi tạo lại container, volume giữ đủ ba bản ghi trong lịch sử migration. Cả ba bảng nghiệp vụ đều rỗng sau rollback, và volume thử nghiệm đã được dọn.
 

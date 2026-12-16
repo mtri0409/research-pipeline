@@ -19,7 +19,7 @@ from pydantic_core import from_json
 from semantic_chunking import ABBREVIATION, BREAK, CHAT_MODEL, PROTECTED_BLOCK, Ollama, read_source, validate_output
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 LOG = logging.getLogger("knowledge-extraction")
 MODEL = CHAT_MODEL
 NUM_CTX = 4096
@@ -824,7 +824,7 @@ def workbook_dois(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input", type=Path, default=ROOT / "output/docling")
+    parser.add_argument("--input", type=Path, default=ROOT / "outputs/docling")
     parser.add_argument("--papers", type=Path, help="Papers workbook used as a DOI allowlist")
     parser.add_argument("--limit", type=int, help="Maximum number of documents")
     parser.add_argument("--chunk", action="append", help="Process only this chunk (single document)")

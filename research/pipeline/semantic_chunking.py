@@ -438,7 +438,8 @@ def process_document(folder, api, count, args):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input", type=Path, default=Path("output/docling"),
+    repo = Path(__file__).resolve().parents[2]
+    parser.add_argument("--input", type=Path, default=repo / "outputs/docling",
                         help="Phase 1 document directory or parent directory")
     parser.add_argument("--limit", type=int, help="Process the first N document directories")
     parser.add_argument("--output-name", default="semantic_chunks.json",

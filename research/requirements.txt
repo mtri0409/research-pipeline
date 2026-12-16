@@ -7,3 +7,5 @@ docling-core==2.109.0
 tiktoken==0.14.0
 psutil==7.2.2
 pydantic>=2,<3
+psycopg[binary]>=3.2,<4
+python-dotenv>=1,<2

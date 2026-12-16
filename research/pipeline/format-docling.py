@@ -14,6 +14,7 @@ from tempfile import NamedTemporaryFile, TemporaryDirectory
 import unicodedata
 
 WORKSPACE = Path(__file__).resolve().parents[1]
+REPO = Path(__file__).resolve().parents[2]
 LOCAL_DEPS = WORKSPACE / ".docling-deps"
 if (LOCAL_DEPS / "docling").is_dir():
     sys.path.insert(0, str(LOCAL_DEPS))
@@ -416,7 +417,7 @@ def parse_args():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=Path("raw_data"))
     parser.add_argument("--papers", type=Path, help="Optional metadata workbook")
-    parser.add_argument("--output", type=Path, default=Path("output/docling"))
+    parser.add_argument("--output", type=Path, default=REPO / "outputs/docling")
     parser.add_argument("--device", choices=("auto", "cpu", "cuda"), default="auto")
     parser.add_argument("--threads", type=int, default=4)
     local_models = WORKSPACE / ".docling-artifacts"

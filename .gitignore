@@ -1,5 +1,6 @@
 # Python
 .venv/
+.venv-reranker/
 venv/
 __pycache__/
 *.py[cod]
@@ -34,7 +35,8 @@ node_modules/
 
 # Research datasets and generated outputs
 /research/raw_data/
-/research/output/
+/outputs/
+/debug/
 
 # AI models and embeddings
 *.npy

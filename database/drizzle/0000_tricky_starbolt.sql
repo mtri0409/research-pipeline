@@ -1,3 +1,4 @@
+CREATE EXTENSION IF NOT EXISTS vector;
 CREATE TABLE "chunks" (
 	"id" uuid PRIMARY KEY DEFAULT gen_random_uuid() NOT NULL,
 	"document_id" uuid NOT NULL,
@@ -35,11 +36,15 @@ CREATE TABLE "documents" (
 CREATE TABLE "embeddings" (
 	"id" uuid PRIMARY KEY DEFAULT gen_random_uuid() NOT NULL,
 	"chunk_id" uuid NOT NULL,
-	"embedding" vector(768) NOT NULL,
+	"embedding" vector NOT NULL,
 	"model" text NOT NULL,
 	"model_version" text NOT NULL,
 	"created_at" timestamp with time zone DEFAULT now(),
-	CONSTRAINT "embeddings_chunk_model_version_unique" UNIQUE("chunk_id","model","model_version")
+	CONSTRAINT "embeddings_chunk_model_version_unique" UNIQUE("chunk_id","model","model_version"),
+	CONSTRAINT "embeddings_model_dimensions" CHECK (
+    vector_dims("embeddings"."embedding") =
+      CASE WHEN "embeddings"."model" = 'qwen3-embedding:0.6b' THEN 1024 ELSE 768 END
+  )
 );
 --> statement-breakpoint
 ALTER TABLE "chunks" ADD CONSTRAINT "chunks_document_id_documents_id_fk" FOREIGN KEY ("document_id") REFERENCES "public"."documents"("id") ON DELETE cascade ON UPDATE no action;--> statement-breakpoint
@@ -47,4 +52,4 @@ ALTER TABLE "embeddings" ADD CONSTRAINT "embeddings_chunk_id_chunks_id_fk" FOREI
 CREATE INDEX "chunks_section_idx" ON "chunks" USING btree ("section");--> statement-breakpoint
 CREATE INDEX "chunks_search_vector_idx" ON "chunks" USING gin ("search_vector");--> statement-breakpoint
 CREATE INDEX "embeddings_model_version_idx" ON "embeddings" USING btree ("model","model_version");--> statement-breakpoint
-CREATE INDEX "embeddings_cosine_idx" ON "embeddings" USING hnsw ("embedding" vector_cosine_ops) WHERE "model" = 'nomic-embed-text:latest' AND "model_version" = '0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f';
+CREATE INDEX "embeddings_qwen_cosine_idx" ON "embeddings" USING hnsw (("embedding"::vector(1024)) vector_cosine_ops) WHERE "model" = 'qwen3-embedding:0.6b' AND "model_version" = 'ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d';

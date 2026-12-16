@@ -98,12 +98,12 @@ def export_graph(graph):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("graph", type=Path, nargs="?",
-                        help="Export one graph (default: all graphs in output/docling)")
+                        help="Export one graph (default: all graphs in outputs/docling)")
     parser.add_argument("--output", type=Path, help="Output path for a single graph")
     args = parser.parse_args()
     if args.output is not None and args.graph is None:
         parser.error("--output requires a single graph path")
-    docling = Path(__file__).resolve().parents[1] / "output" / "docling"
+    docling = Path(__file__).resolve().parents[2] / "outputs" / "docling"
     graphs = [args.graph] if args.graph is not None else sorted(
         path for path in docling.glob("document_*/knowledge_graph.json") if path.is_file()
     )

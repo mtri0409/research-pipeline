@@ -1,4 +1,4 @@
-"""Run Phase 2 against output/docling with five cosine threshold pairs."""
+"""Run Phase 2 against outputs/docling with five cosine threshold pairs."""
 
 import argparse
 from pathlib import Path
@@ -15,7 +15,7 @@ def main():
         parser.error("--limit must be positive")
 
     script_dir = Path(__file__).resolve().parent
-    root = script_dir.parent
+    root = script_dir.parents[2]
     # Change one threshold at a time relative to the default pair.
     variants = [("0.50", "0.80"), ("0.40", "0.80"), ("0.60", "0.80"),
                 ("0.50", "0.70"), ("0.50", "0.90")]
@@ -23,7 +23,7 @@ def main():
     for index, (split, merge) in enumerate(variants, 1):
         output = f"semantic_chunks_{index:02d}_cosine_split_{split}_merge_{merge}.json"
         command = [
-            sys.executable, str(script_dir / "semantic_chunking.py"), "--input", str(root / "output" / "docling"),
+            sys.executable, str(script_dir / "semantic_chunking.py"), "--input", str(root / "outputs" / "docling"),
             "--split-threshold", split, "--merge-threshold", merge, "--output-name", output,
         ]
         if args.limit is not None:

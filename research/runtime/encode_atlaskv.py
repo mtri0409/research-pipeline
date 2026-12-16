@@ -17,7 +17,7 @@ import generate_kb_embeddings_gmm as upstream
 from sentence_transformers import SentenceTransformer
 
 parser = argparse.ArgumentParser(description="Encode existing Docling QKV as AtlasKV memory.")
-parser.add_argument("--input-dir", type=Path, default=repo / "research/output/docling")
+parser.add_argument("--input-dir", type=Path, default=repo / "outputs/docling")
 parser.add_argument("--output-dir", type=Path, default=repo / "outputs/atlaskv-docling")
 args = parser.parse_args()
 

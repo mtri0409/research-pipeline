@@ -28,7 +28,7 @@ python format-data.py --only 10.1371 --limit 1
 python format-data.py --only 10.1371 --force
 ```
 
-Mặc định đọc PDF trực tiếp trong `raw_data/` và ghi vào `output/`. Dùng `--dpi 200` để thay độ phân giải ảnh render hoặc `--log-level DEBUG` để xem log chi tiết hơn. Chạy `python format-data.py --help` để xem các tùy chọn.
+Mặc định đọc PDF trực tiếp trong `raw_data/` và ghi vào `../outputs/docling/`. Dùng `--dpi 200` để thay độ phân giải ảnh render hoặc `--log-level DEBUG` để xem log chi tiết hơn. Chạy `python format-data.py --help` để xem các tùy chọn.
 
 ## Đầu ra
 
