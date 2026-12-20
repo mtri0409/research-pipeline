@@ -158,6 +158,33 @@ ORDER BY distance LIMIT 5;
 ROLLBACK;
 ```
 
+## Dịch vụ nạp tài liệu (FastAPI)
+
+`research/pipeline/service.py` gói ba bước trên thành API nhận nhiều PDF, kiểm tra trùng và trả trạng thái từng tệp. Cài Docling vào đúng môi trường Python sẽ chạy pipeline, rồi khởi động dịch vụ:
+
+```powershell
+python -m pip install "docling==2.156.0" "docling-core==2.109.0"
+python research/pipeline/service.py --port 8000
+```
+
+Kiểm tra dịch vụ:
+
+```powershell
+curl.exe http://127.0.0.1:8000/status
+```
+
+`ready: true` nghĩa là Python, các script, PostgreSQL và các model Ollama (`qwen3-embedding:0.6b`, `nomic-embed-text`, `qwen3:4b`) đều sẵn sàng. Gửi một hoặc nhiều PDF:
+
+```powershell
+curl.exe -F "files=@duong\dan\bai.pdf" -F "mode=parallel" -F "workers=2" http://127.0.0.1:8000/ingest
+```
+
+`mode` là `sequential` (mặc định, một tệp mỗi lần) hoặc `parallel` với `workers` từ 2 đến 8. API trả về job ID; theo dõi bằng `GET /jobs/{id}`. Mỗi tệp có trạng thái `queued`, `running`, `completed`, `duplicate` hoặc `failed` cùng tiến độ ba bước `docling`, `semantic`, `ingest`.
+
+Trước khi xử lý, dịch vụ tính SHA-256 và đối chiếu tài liệu đã có embedding đầy đủ trong PostgreSQL. Tệp trùng được đánh dấu `duplicate` và bỏ qua; gửi `force=true` để chạy lại. Tệp tải lên được giữ tạm trong `research/runtime/uploads`, kết quả ghi vào `outputs/docling`.
+
+Trang `/knowledge` của ứng dụng TanStack gọi các route `/api/knowledge` và `/api/knowledge/{jobId}`. Các route này chuyển tiếp tới `PIPELINE_API_URL` (mặc định `http://127.0.0.1:8000`). Đặt biến này trong `.env` nếu dịch vụ chạy ở địa chỉ khác, và khởi động lại Vite sau khi đổi biến.
+
 ## Hybrid Search và RAG
 
 Chạy từ thư mục gốc repo với Node.js 22.6+, PostgreSQL đã nạp semantic chunks và Ollama có `qwen3-embedding:0.6b` cùng `qwen3:4b`. CLI đọc `DATABASE_URL` và `OLLAMA_HOST` từ môi trường hoặc `.env`. Có thể đặt `OLLAMA_CHAT_MODEL` để chọn model sinh câu trả lời. Model embedding dùng digest khai báo trong schema.

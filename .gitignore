@@ -35,7 +35,10 @@ node_modules/
 
 # Research datasets and generated outputs
 /research/raw_data/
+/research/runtime/uploads/
+/research/.docling-artifacts/
 /outputs/
+/output/
 /debug/
 
 # AI models and embeddings

@@ -421,7 +421,10 @@ def parse_args():
     parser.add_argument("--device", choices=("auto", "cpu", "cuda"), default="auto")
     parser.add_argument("--threads", type=int, default=4)
     local_models = WORKSPACE / ".docling-artifacts"
-    parser.add_argument("--artifacts", type=Path, default=local_models if local_models.is_dir() else None)
+    has_local_models = local_models.is_dir() and any(
+        entry.is_dir() and not entry.name.startswith(".") for entry in local_models.iterdir()
+    )
+    parser.add_argument("--artifacts", type=Path, default=local_models if has_local_models else None)
     parser.add_argument("--limit", type=int)
     parser.add_argument("--force", action="store_true")
     args = parser.parse_args()

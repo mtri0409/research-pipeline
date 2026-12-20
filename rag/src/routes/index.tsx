@@ -1,6 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowDown, ArrowRight, BookOpen, FileSearch, FileText, LibraryBig, MessageSquareText } from "lucide-react";
-import { Badge } from "../components/ui/badge.tsx";
 import { Button } from "../components/ui/button.tsx";
 
 export const Route = createFileRoute("/")({ component: Home });
@@ -34,7 +33,7 @@ function Home() {
         </Link>
         <Link to="/knowledge" className="workspace-card">
           <span className="tile-icon"><LibraryBig size={23} /></span>
-          <span className="workspace-copy"><strong className="flex flex-wrap items-center gap-2">Nạp tri thức <Badge>Đang phát triển</Badge></strong><span>Chọn tài liệu PDF để chuẩn bị nạp vào kho tri thức.</span></span>
+          <span className="workspace-copy"><strong>Nạp tri thức</strong><span>Tải tài liệu PDF lên để xử lý và bổ sung vào kho tri thức.</span></span>
           <ArrowRight className="card-arrow" size={20} />
         </Link>
       </section>

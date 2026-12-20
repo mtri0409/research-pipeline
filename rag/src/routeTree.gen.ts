@@ -14,6 +14,8 @@ import { Route as BenchmarkRouteImport } from './routes/benchmark'
 import { Route as ChatRouteImport } from './routes/chat'
 import { Route as KnowledgeRouteImport } from './routes/knowledge'
 import { Route as ApiChatRouteImport } from './routes/api/chat'
+import { Route as ApiKnowledgeRouteImport } from './routes/api/knowledge'
+import { Route as ApiKnowledgeJobIdRouteImport } from './routes/api/knowledge.$jobId'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -40,6 +42,16 @@ const ApiChatRoute = ApiChatRouteImport.update({
   path: '/api/chat',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiKnowledgeRoute = ApiKnowledgeRouteImport.update({
+  id: '/api/knowledge',
+  path: '/api/knowledge',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiKnowledgeJobIdRoute = ApiKnowledgeJobIdRouteImport.update({
+  id: '/$jobId',
+  path: '/$jobId',
+  getParentRoute: () => ApiKnowledgeRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -47,6 +59,8 @@ export interface FileRoutesByFullPath {
   '/chat': typeof ChatRoute
   '/knowledge': typeof KnowledgeRoute
   '/api/chat': typeof ApiChatRoute
+  '/api/knowledge': typeof ApiKnowledgeRouteWithChildren
+  '/api/knowledge/$jobId': typeof ApiKnowledgeJobIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -54,6 +68,8 @@ export interface FileRoutesByTo {
   '/chat': typeof ChatRoute
   '/knowledge': typeof KnowledgeRoute
   '/api/chat': typeof ApiChatRoute
+  '/api/knowledge': typeof ApiKnowledgeRouteWithChildren
+  '/api/knowledge/$jobId': typeof ApiKnowledgeJobIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -62,13 +78,37 @@ export interface FileRoutesById {
   '/chat': typeof ChatRoute
   '/knowledge': typeof KnowledgeRoute
   '/api/chat': typeof ApiChatRoute
+  '/api/knowledge': typeof ApiKnowledgeRouteWithChildren
+  '/api/knowledge/$jobId': typeof ApiKnowledgeJobIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/benchmark' | '/chat' | '/knowledge' | '/api/chat'
+  fullPaths:
+    | '/'
+    | '/benchmark'
+    | '/chat'
+    | '/knowledge'
+    | '/api/chat'
+    | '/api/knowledge'
+    | '/api/knowledge/$jobId'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/benchmark' | '/chat' | '/knowledge' | '/api/chat'
-  id: '__root__' | '/' | '/benchmark' | '/chat' | '/knowledge' | '/api/chat'
+  to:
+    | '/'
+    | '/benchmark'
+    | '/chat'
+    | '/knowledge'
+    | '/api/chat'
+    | '/api/knowledge'
+    | '/api/knowledge/$jobId'
+  id:
+    | '__root__'
+    | '/'
+    | '/benchmark'
+    | '/chat'
+    | '/knowledge'
+    | '/api/chat'
+    | '/api/knowledge'
+    | '/api/knowledge/$jobId'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -77,6 +117,7 @@ export interface RootRouteChildren {
   ChatRoute: typeof ChatRoute
   KnowledgeRoute: typeof KnowledgeRoute
   ApiChatRoute: typeof ApiChatRoute
+  ApiKnowledgeRoute: typeof ApiKnowledgeRouteWithChildren
 }
 
 declare module '@tanstack/react-router' {
@@ -116,8 +157,34 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiChatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/knowledge': {
+      id: '/api/knowledge'
+      path: '/api/knowledge'
+      fullPath: '/api/knowledge'
+      preLoaderRoute: typeof ApiKnowledgeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/knowledge/$jobId': {
+      id: '/api/knowledge/$jobId'
+      path: '/$jobId'
+      fullPath: '/api/knowledge/$jobId'
+      preLoaderRoute: typeof ApiKnowledgeJobIdRouteImport
+      parentRoute: typeof ApiKnowledgeRoute
+    }
   }
 }
+
+interface ApiKnowledgeRouteChildren {
+  ApiKnowledgeJobIdRoute: typeof ApiKnowledgeJobIdRoute
+}
+
+const ApiKnowledgeRouteChildren: ApiKnowledgeRouteChildren = {
+  ApiKnowledgeJobIdRoute: ApiKnowledgeJobIdRoute,
+}
+
+const ApiKnowledgeRouteWithChildren = ApiKnowledgeRoute._addFileChildren(
+  ApiKnowledgeRouteChildren,
+)
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
@@ -125,6 +192,7 @@ const rootRouteChildren: RootRouteChildren = {
   ChatRoute: ChatRoute,
   KnowledgeRoute: KnowledgeRoute,
   ApiChatRoute: ApiChatRoute,
+  ApiKnowledgeRoute: ApiKnowledgeRouteWithChildren,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
