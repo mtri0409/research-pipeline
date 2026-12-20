@@ -1,0 +1,497 @@
+{
+  "records": 20,
+  "independent_questions": 17,
+  "bilingual_pairs": 3,
+  "legacy_exact_text_matches": 0,
+  "source_pdf_verified_records": 20,
+  "evidence_references": 35,
+  "evidence_with_semantic_match": 35,
+  "records_with_all_evidence_mapped": 20,
+  "legacy_normalized_question_count": 76,
+  "allocation": {
+    "category": {
+      "A": 3,
+      "B": 3,
+      "C": 2,
+      "D": 3,
+      "E": 3,
+      "F": 2,
+      "G": 2,
+      "H": 2
+    },
+    "difficulty": {
+      "easy": 6,
+      "medium": 9,
+      "hard": 5
+    },
+    "language": {
+      "vi": 14,
+      "en": 6
+    },
+    "split": {
+      "development": 5,
+      "test": 10,
+      "validation": 5
+    },
+    "expected_behavior": {
+      "answer": 18,
+      "clarify": 1,
+      "correct_premise": 1
+    }
+  },
+  "records_by_doi": {
+    "10.1007/s10499-024-01769-w": 1,
+    "10.1007/s10499-025-02407-9": 1,
+    "10.1007/s11270-021-05075-6": 2,
+    "10.1021/acs.est.5c06682": 3,
+    "10.12911/22998993/157648": 1,
+    "10.1371/journal.pclm.0000017": 2,
+    "10.22271/fish.2021.v9.i1e.2426": 2,
+    "10.3390/antiox12020406": 1,
+    "10.3390/fishes9120490": 3,
+    "10.3390/life13061282": 1,
+    "10.3390/microorganisms14040925": 2,
+    "10.9734/ajfar/2026/v28i101176": 3,
+    "10.9734/arrb/2026/v41i72418": 1
+  },
+  "corpus": {
+    "extracted_documents": 34,
+    "extracted_semantic_chunks": 1758,
+    "live_database_chunks": null,
+    "live_indexed_chunks": null,
+    "live_difference": null,
+    "historical_database_chunks": 1473,
+    "historical_arithmetic_difference": 285
+  },
+  "coverage_issues": [
+    {
+      "question_id": "Q0001",
+      "evidence_group": "E01",
+      "doi": "10.9734/ajfar/2026/v28i101176",
+      "pdf_page": 6,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_9734_ajfar_2026_v28i101176_58a10dcbf172:SEM_0032"
+      ]
+    },
+    {
+      "question_id": "Q0002",
+      "evidence_group": "E01",
+      "doi": "10.9734/ajfar/2026/v28i101176",
+      "pdf_page": 6,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_9734_ajfar_2026_v28i101176_58a10dcbf172:SEM_0032"
+      ]
+    },
+    {
+      "question_id": "Q0003",
+      "evidence_group": "E01",
+      "doi": "10.9734/arrb/2026/v41i72418",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_9734_arrb_2026_v41i72418_c4cc76935f3b:SEM_0006"
+      ]
+    },
+    {
+      "question_id": "Q0004",
+      "evidence_group": "E01",
+      "doi": "10.1371/journal.pclm.0000017",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1371_journal_pclm_0000017_52dce30f18c9:SEM_0003"
+      ]
+    },
+    {
+      "question_id": "Q0005",
+      "evidence_group": "E01",
+      "doi": "10.1371/journal.pclm.0000017",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1371_journal_pclm_0000017_52dce30f18c9:SEM_0003"
+      ]
+    },
+    {
+      "question_id": "Q0006",
+      "evidence_group": "E01",
+      "doi": "10.12911/22998993/157648",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0003"
+      ]
+    },
+    {
+      "question_id": "Q0007",
+      "evidence_group": "E01",
+      "doi": "10.22271/fish.2021.v9.i1e.2426",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_22271_fish_2021_v9_i1e_2426_4110b2bcff5c:SEM_0011"
+      ]
+    },
+    {
+      "question_id": "Q0007",
+      "evidence_group": "E02",
+      "doi": "10.22271/fish.2021.v9.i1e.2426",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_22271_fish_2021_v9_i1e_2426_4110b2bcff5c:SEM_0011"
+      ]
+    },
+    {
+      "question_id": "Q0008",
+      "evidence_group": "E01",
+      "doi": "10.3390/antiox12020406",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_3390_antiox12020406_3f824d4a27ea:SEM_0003"
+      ]
+    },
+    {
+      "question_id": "Q0009",
+      "evidence_group": "E01",
+      "doi": "10.3390/fishes9120490",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_3390_fishes9120490_28fd17c4f44a:SEM_0003"
+      ]
+    },
+    {
+      "question_id": "Q0010",
+      "evidence_group": "E01",
+      "doi": "10.22271/fish.2021.v9.i1e.2426",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_22271_fish_2021_v9_i1e_2426_4110b2bcff5c:SEM_0011"
+      ]
+    },
+    {
+      "question_id": "Q0011",
+      "evidence_group": "E01",
+      "doi": "10.1007/s11270-021-05075-6",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1007_s11270_021_05075_6_57a1441035f5:SEM_0001"
+      ]
+    },
+    {
+      "question_id": "Q0012",
+      "evidence_group": "E01",
+      "doi": "10.1007/s10499-024-01769-w",
+      "pdf_page": 9,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1007_s10499_024_01769_w_939c0db55ee6:SEM_0017"
+      ]
+    },
+    {
+      "question_id": "Q0012",
+      "evidence_group": "E02",
+      "doi": "10.1007/s10499-024-01769-w",
+      "pdf_page": 17,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1007_s10499_024_01769_w_939c0db55ee6:SEM_0036"
+      ]
+    },
+    {
+      "question_id": "Q0012",
+      "evidence_group": "E03",
+      "doi": "10.1007/s10499-024-01769-w",
+      "pdf_page": 17,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1007_s10499_024_01769_w_939c0db55ee6:SEM_0036"
+      ]
+    },
+    {
+      "question_id": "Q0013",
+      "evidence_group": "E01",
+      "doi": "10.1007/s10499-025-02407-9",
+      "pdf_page": 6,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0015"
+      ]
+    },
+    {
+      "question_id": "Q0013",
+      "evidence_group": "E02",
+      "doi": "10.1007/s10499-025-02407-9",
+      "pdf_page": 8,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0025"
+      ]
+    },
+    {
+      "question_id": "Q0013",
+      "evidence_group": "E03",
+      "doi": "10.1007/s10499-025-02407-9",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0002"
+      ]
+    },
+    {
+      "question_id": "Q0014",
+      "evidence_group": "E01",
+      "doi": "10.1021/acs.est.5c06682",
+      "pdf_page": 6,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1021_acs_est_5c06682_aec8bfb9dd02:SEM_0020"
+      ]
+    },
+    {
+      "question_id": "Q0014",
+      "evidence_group": "E02",
+      "doi": "10.1021/acs.est.5c06682",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1021_acs_est_5c06682_aec8bfb9dd02:SEM_0004"
+      ]
+    },
+    {
+      "question_id": "Q0015",
+      "evidence_group": "E01",
+      "doi": "10.1021/acs.est.5c06682",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1021_acs_est_5c06682_aec8bfb9dd02:SEM_0004"
+      ]
+    },
+    {
+      "question_id": "Q0015",
+      "evidence_group": "E02",
+      "doi": "10.1021/acs.est.5c06682",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1021_acs_est_5c06682_aec8bfb9dd02:SEM_0004"
+      ]
+    },
+    {
+      "question_id": "Q0015",
+      "evidence_group": "E03",
+      "doi": "10.3390/fishes9120490",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_3390_fishes9120490_28fd17c4f44a:SEM_0003"
+      ]
+    },
+    {
+      "question_id": "Q0015",
+      "evidence_group": "E04",
+      "doi": "10.3390/fishes9120490",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_3390_fishes9120490_28fd17c4f44a:SEM_0003"
+      ]
+    },
+    {
+      "question_id": "Q0016",
+      "evidence_group": "E01",
+      "doi": "10.1021/acs.est.5c06682",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1021_acs_est_5c06682_aec8bfb9dd02:SEM_0004"
+      ]
+    },
+    {
+      "question_id": "Q0016",
+      "evidence_group": "E02",
+      "doi": "10.1021/acs.est.5c06682",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1021_acs_est_5c06682_aec8bfb9dd02:SEM_0004"
+      ]
+    },
+    {
+      "question_id": "Q0016",
+      "evidence_group": "E03",
+      "doi": "10.3390/fishes9120490",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_3390_fishes9120490_28fd17c4f44a:SEM_0003"
+      ]
+    },
+    {
+      "question_id": "Q0016",
+      "evidence_group": "E04",
+      "doi": "10.3390/fishes9120490",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_3390_fishes9120490_28fd17c4f44a:SEM_0003"
+      ]
+    },
+    {
+      "question_id": "Q0017",
+      "evidence_group": "E01",
+      "doi": "10.3390/microorganisms14040925",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_3390_microorganisms14040925_e287d647c1a6:SEM_0003"
+      ]
+    },
+    {
+      "question_id": "Q0018",
+      "evidence_group": "E01",
+      "doi": "10.1007/s11270-021-05075-6",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1007_s11270_021_05075_6_57a1441035f5:SEM_0001"
+      ]
+    },
+    {
+      "question_id": "Q0018",
+      "evidence_group": "E02",
+      "doi": "10.1007/s11270-021-05075-6",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_1007_s11270_021_05075_6_57a1441035f5:SEM_0001"
+      ]
+    },
+    {
+      "question_id": "Q0019",
+      "evidence_group": "E01",
+      "doi": "10.3390/life13061282",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0003"
+      ]
+    },
+    {
+      "question_id": "Q0019",
+      "evidence_group": "E02",
+      "doi": "10.3390/microorganisms14040925",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_3390_microorganisms14040925_e287d647c1a6:SEM_0003"
+      ]
+    },
+    {
+      "question_id": "Q0020",
+      "evidence_group": "E01",
+      "doi": "10.9734/ajfar/2026/v28i101176",
+      "pdf_page": 5,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_9734_ajfar_2026_v28i101176_58a10dcbf172:SEM_0021"
+      ]
+    },
+    {
+      "question_id": "Q0020",
+      "evidence_group": "E02",
+      "doi": "10.9734/ajfar/2026/v28i101176",
+      "pdf_page": 1,
+      "coverage_status": null,
+      "coverage_verification": "live_index_unavailable",
+      "semantic_chunk_ids": [
+        "document_10_9734_ajfar_2026_v28i101176_58a10dcbf172:SEM_0004"
+      ]
+    }
+  ],
+  "manual_review": [
+    {
+      "question_ids": [
+        "Q0012",
+        "Q0013",
+        "Q0014",
+        "Q0015",
+        "Q0016"
+      ],
+      "reason": "Rà độc lập độ đầy đủ và giới hạn của các kết luận tổng hợp."
+    },
+    {
+      "question_ids": [
+        "Q0019",
+        "Q0020"
+      ],
+      "reason": "Rà tiêu chí làm rõ và đính chính tiền đề."
+    },
+    {
+      "question_ids": [
+        "Q0001",
+        "Q0002",
+        "Q0003",
+        "Q0004",
+        "Q0005",
+        "Q0006",
+        "Q0007",
+        "Q0008",
+        "Q0009",
+        "Q0010",
+        "Q0011",
+        "Q0012",
+        "Q0013",
+        "Q0014",
+        "Q0015",
+        "Q0016",
+        "Q0017",
+        "Q0018",
+        "Q0019",
+        "Q0020"
+      ],
+      "reason": "Xác minh độ phủ trên index live khi PostgreSQL truy cập được."
+    }
+  ]
+}

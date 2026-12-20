@@ -2,6 +2,7 @@ import { init } from "@heyputer/puter.js/src/init.cjs";
 import type { GenerationBackend } from "./rag.ts";
 
 export const nemotronModel = "nvidia/nemotron-3-ultra-550b-a55b:free";
+export const queryModel = "nvidia/nemotron-3.5-lightning:free";
 const outputName = "rag_answer";
 const maxTokens = 2048;
 const timeoutMs = 180_000;
@@ -15,10 +16,14 @@ type OpenRouterReply = {
   usage?: { prompt_tokens?: number; completion_tokens?: number };
 };
 
-export function openRouterBackend(apiKey?: string): GenerationBackend {
+export function openRouterBackend(apiKey?: string, model = nemotronModel): GenerationBackend {
+  const toolName = model === queryModel ? "query_plan" : outputName;
+  const description = model === queryModel
+    ? "Return the keywords and structured analysis for the search query."
+    : "Return the final answer with its evidence citations.";
   return {
     name: "OpenRouter",
-    model: nemotronModel,
+    model,
     async generate(system, input, schema) {
       if (!apiKey) throw new Error("Set OPENROUTER_API_KEY in the repository .env");
       const response = await fetch("https://openrouter.ai/api/v1/chat/completions", {
@@ -26,16 +31,16 @@ export function openRouterBackend(apiKey?: string): GenerationBackend {
         headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
         signal: AbortSignal.timeout(timeoutMs),
         body: JSON.stringify({
-          model: nemotronModel,
+          model,
           messages: [{ role: "system", content: system }, { role: "user", content: input }],
           temperature: 0,
           max_tokens: maxTokens,
           reasoning: { enabled: false },
           tools: [{
             type: "function",
-            function: { name: outputName, description: "Return the final answer with its evidence citations.", parameters: schema },
+            function: { name: toolName, description, parameters: schema },
           }],
-          tool_choice: { type: "function", function: { name: outputName } },
+          tool_choice: { type: "function", function: { name: toolName } },
           provider: { require_parameters: true },
         }),
       });
@@ -45,7 +50,7 @@ export function openRouterBackend(apiKey?: string): GenerationBackend {
       const choice = reply.choices?.[0];
       const calls = choice?.message?.tool_calls;
       return {
-        message: { content: calls?.length === 1 && calls[0].function.name === outputName ? calls[0].function.arguments : undefined },
+        message: { content: calls?.length === 1 && calls[0].function.name === toolName ? calls[0].function.arguments : undefined },
         done_reason: choice?.finish_reason,
         prompt_eval_count: reply.usage?.prompt_tokens,
         eval_count: reply.usage?.completion_tokens,

@@ -1,0 +1,202 @@
+# 200 câu hỏi mô phỏng chat
+
+- **Q0001** — Cirata dùng loại vật liệu nào làm phao cho phần lớn lồng nuôi nổi?
+- **Q0002** — What material was used for flotation on most floating fish cages at Cirata?
+- **Q0003** — Khảo sát về chấp nhận cá nuôi ở ven biển Bờ Biển Ngà thực hiện tại những thành phố nào?
+- **Q0004** — Nghiên cứu tổng quan về cá hồi Đại Tây Dương ở Na Uy ghi nhận bao nhiêu tác động khí hậu và bao nhiêu biện pháp thích ứng?
+- **Q0005** — How many climate impacts and adaptation responses did the Atlantic salmon case study in Norway identify?
+- **Q0006** — Mức cao nhất trong khoảng nồng độ chất ô nhiễm được báo cáo cho nước mương và nước ao ở trại tôm Sinaloa là bao nhiêu?
+- **Q0007** — Trong thí nghiệm phụ gia thảo dược cho cá rô phi bột, cá được bố trí vào bể ra sao?
+- **Q0008** — How did the astaxanthin study measure extract content and characterize carotenoid profiles?
+- **Q0009** — Ở nước thải nuôi tôm, bài phối hợp cá rô phi và Spirulina quy vai trò xử lý chất lơ lửng và dinh dưỡng hòa tan cho từng thành phần như thế nào?
+- **Q0010** — Did the 3% herbal diets change whole-body composition in Nile tilapia fry, and which components were assessed?
+- **Q0011** — Trong thử nghiệm atrazine kéo dài 28 ngày, thay đổi nào ở tôm mysid làm cơ sở xác định nồng độ thấp nhất có tác động quan sát được?
+- **Q0012** — Vì sao đọc riêng chỉ số sản xuất có thể bỏ sót bất lợi về tăng trưởng trong thí nghiệm cho tôm ăn ấu trùng ruồi lính đen?
+- **Q0013** — Khi giun Eurythoe tự phân mảnh, nhóm nghiên cứu xử lý các mảnh ra sao khi tính tăng trưởng? Kết quả giữa nhóm thức ăn viên, rau bina và tảo theo dõi được thế nào?
+- **Q0014** — Tại sao cắt nguồn dinh dưỡng từ đất liền vẫn chưa đủ để chống thiếu oxy trong kịch bản khí hậu của nghiên cứu cửa sông, và nuôi hàu giúp bổ sung ở khâu nào?
+- **Q0015** — Hai nghiên cứu xử lý dinh dưỡng bằng sinh vật nuôi ở cửa sông và trong nước thải trại tôm khác nhau thế nào về môi trường và bằng chứng hiệu quả?
+- **Q0016** — How do the estuary and shrimp-effluent studies differ in setting and in their evidence for using cultured organisms to remove nutrients?
+- **Q0017** — Với cá Schizopygopsis younghusbandi, hệ nào dẫn đầu về tăng trưởng và những hệ nào dẫn đầu về tỷ lệ sống?
+- **Q0018** — Trong thử nghiệm atrazine 96 giờ, tác động quan sát được ở hàu miền Đông và tôm mysid khác nhau thế nào?
+- **Q0019** — Hệ tuần hoàn nuôi con nào tăng trưởng tốt hơn vậy?
+- **Q0020** — Since dissolved oxygen met the cited standards at every Cirata cage site, what water quality concern did the authors identify?
+- **Q0021** — Trong bài về ruồi lính đen, nguyên liệu từ côn trùng được dùng để thay thế một phần thành phần nào trong thức ăn tôm thẻ?
+- **Q0022** — What component of whiteleg shrimp feed did black soldier fly larvae partially replace?
+- **Q0023** — Trong thí nghiệm bổ sung probiotic thương mại vào nước nuôi tôm thẻ, mỗi nghiệm thức được lặp lại mấy lần?
+- **Q0024** — How many replicates per treatment were used in the commercial probiotic trial in whiteleg shrimp water?
+- **Q0025** — Nghiên cứu trên cá Hilsa dùng loại phép phân tích nào để đặc trưng protein trong huyết thanh?
+- **Q0026** — What analytical approach was used to characterize serum proteins in the Hilsa study?
+- **Q0027** — Theo bài probiotic thương mại cho tôm thẻ, hoạt tính catalase và nồng độ malondialdehyde thay đổi thế nào so với nhóm đối chứng?
+- **Q0028** — How did catalase activity and malondialdehyde concentration change relative to controls in the commercial whiteleg shrimp probiotic trial?
+- **Q0029** — Trong nghiên cứu bột vỏ tôm, nên dựa vào những kết quả nào để giải thích vì sao độ ẩm ảnh hưởng đến hiệu suất thu protease?
+- **Q0030** — Which results from the shrimp-shell study help explain why moisture matters for protease yield?
+- **Q0031** — Hai bài về bột vỏ tôm lên men và chiết astaxanthin tận dụng phụ phẩm tôm theo hai hướng nào, với đầu ra đo được nào?
+- **Q0032** — How do the shrimp-shell fermentation and astaxanthin extraction papers valorize shrimp by-products, and what outputs do they measure?
+- **Q0033** — Trong nghiên cứu atrazine, thử nghiệm cấp và dài hạn trên tôm mysid khác nhau thế nào về thời gian và chỉ tiêu đánh giá?
+- **Q0034** — How did the acute and chronic mysid atrazine tests differ in duration and measured endpoints?
+- **Q0035** — Mức bổ sung đã dùng trong thí nghiệm là bao nhiêu?
+- **Q0036** — How much supplementation did they use in the experiment?
+- **Q0037** — Trong bộ ảnh ShrimpDiseaseBD, kho lưu trữ nào được bài báo dẫn để tải dữ liệu?
+- **Q0038** — Which repository does the ShrimpDiseaseBD paper point readers to for downloading the dataset?
+- **Q0039** — Bộ hướng dẫn báo cáo thử nghiệm thức ăn từ côn trùng đề xuất bao nhiêu tham số?
+- **Q0040** — How many reporting parameters did the insect-based shrimp feed study propose?
+- **Q0041** — Nhóm nghiên cứu REST kết hợp các phương pháp nào để khảo sát biểu hiện theo vùng não và đồng định vị ở cấp tế bào?
+- **Q0042** — Which methods did the REST study combine to assess expression across brain regions and cellular co-localization?
+- **Q0043** — Trong nghiên cứu florfenicol trên cá rô phi, calcium và chloride huyết thanh biến động thế nào khi liều tăng?
+- **Q0044** — How did serum calcium and chloride change with increasing florfenicol dose in the Nile tilapia study?
+- **Q0045** — Trong bài Cirata, quan sát chất lượng nước và khảo sát vật liệu lồng giải thích hai nhóm thách thức nào mà người nuôi phải xử lý?
+- **Q0046** — Which two kinds of challenges for farmers are illustrated by the Cirata water-quality observations and cage-material survey?
+- **Q0047** — Bộ dữ liệu ShrimpDiseaseBD và nghiên cứu CNN trên cá nước ngọt cung cấp hai loại bằng chứng nào về khả năng phát hiện bệnh dựa trên ảnh?
+- **Q0048** — What different kinds of evidence do ShrimpDiseaseBD and the freshwater-fish CNN study provide for image-based disease detection?
+- **Q0049** — So sánh đáp ứng về lượng ăn và tổn thương mô giữa hai mức florfenicol trong báo cáo trên cá rô phi.
+- **Q0050** — How did feed intake and tissue damage differ between the two florfenicol doses in the Nile tilapia study?
+- **Q0051** — Tỷ lệ sống của tôm ở nhóm xử lý tốt nhất là bao nhiêu?
+- **Q0052** — What was the shrimp survival rate in the best-performing treatment group?
+- **Q0053** — Sinh vật nào được dùng trong thử nghiệm độc tính atrazine cấp tính có đo tăng trưởng vỏ?
+- **Q0054** — Which organism was used in the acute atrazine test that measured shell growth?
+- **Q0055** — Mức protein của hai mẫu Eurythoe trải trong khoảng bao nhiêu phần trăm khối lượng khô?
+- **Q0056** — What range of protein content, as a percentage of dry weight, was reported across the Eurythoe specimens?
+- **Q0057** — Nghiên cứu tại Cirata chọn người nuôi theo cách nào và kết hợp những công cụ thu thập dữ liệu gì?
+- **Q0058** — How did the Cirata study select farmers, and which data-collection methods did it combine?
+- **Q0059** — Bài astaxanthin ghi nhận những dạng sắc tố nào trong các dịch chiết khi phân tích bằng HPLC?
+- **Q0060** — Which pigment forms did HPLC reveal in the shrimp by-product extracts in the astaxanthin study?
+- **Q0061** — Hãy liên hệ cách lấy mẫu và kết quả về địa điểm mua cá trong nghiên cứu Bờ Biển Ngà để nêu phạm vi có thể diễn giải kết quả.
+- **Q0062** — How do the recruitment method and purchasing findings define the scope of the Côte d’Ivoire consumer study?
+- **Q0063** — Hai bài về độc tính atrazine và chất ô nhiễm ở Sinaloa đóng góp bằng chứng gì cho việc đánh giá rủi ro và vì sao không thể lấy một ngưỡng độc tính áp thẳng sang trại tôm?
+- **Q0064** — How do the atrazine toxicity and Sinaloa contamination studies inform risk assessment, and why can their results not be directly treated as a common farm toxicity threshold?
+- **Q0065** — Bài astaxanthin cho thấy hai công nghệ xử lý có cùng chiều tác động đến thu hồi sắc tố so với đối chứng hay không?
+- **Q0066** — In the astaxanthin study, did both processing technologies affect pigment recovery in the same direction relative to the control?
+- **Q0067** — What was the net revenue in the following year for the Cirata household with the lowest cage costs?
+- **Q0068** — Trong nghiên cứu ở Sinaloa, tên thuốc diệt nấm nào đi cùng nồng độ tồn dư cao nhất được nêu trong phần tóm tắt?
+- **Q0069** — Which fungicide was associated with the highest residue concentration cited in the Sinaloa abstract?
+- **Q0070** — Trong thí nghiệm atrazine cấp tính 96 giờ, LC50 của tôm mysid là bao nhiêu, tính theo nồng độ hoạt chất?
+- **Q0071** — What was the 96-hour LC50 for mysid shrimp, in units of active ingredient concentration?
+- **Q0072** — Which variables did the Côte d’Ivoire study compare using descriptive statistics?
+- **Q0073** — Nghiên cứu cá da trơn châu Âu phát hiện gì về vị của thịt cá trong hai hệ nuôi?
+- **Q0074** — What did the European catfish study find about the taste of fish from the two culture systems?
+- **Q0075** — How do image collection and processing in ShrimpDiseaseBD limit what we can infer about performance on images from another shrimp farm?
+- **Q0076** — Hai nghiên cứu cá da trơn châu Âu và cá Schizopygopsis younghusbandi cho biết gì về sự phụ thuộc của kết quả tăng trưởng trong RAS vào loài và hệ so sánh?
+- **Q0077** — What do the European catfish and Schizopygopsis younghusbandi studies show about whether growth outcomes in RAS depend on species and comparators?
+- **Q0078** — How did male Eurythoe specimens in spec. 1 differ from the other groups in lipid and carbohydrate content?
+- **Q0079** — Can the ShrimpDiseaseBD paper establish the retail shelf life in days for the first photographed shrimp?
+- **Q0080** — What are the two amino acids in the AMG treatment in the Nile tilapia feeding trial?
+- **Q0081** — How many consumers completed the survey in the coastal cities of Côte d’Ivoire?
+- **Q0082** — What types of sources did the Norway salmon case study use to compile climate impacts and adaptation responses?
+- **Q0083** — Did marine or freshwater fish dominate consumer preferences in the surveyed coastal cities of Côte d’Ivoire?
+- **Q0084** — Why are sampling environment and fish origin important when interpreting the common carp findings on gut microbiota and antimicrobial resistance?
+- **Q0085** — How do the farmed-versus-wild carp survey and the Egyptian tilapia farm study differ in what their samples can establish about antimicrobial resistance?
+- **Q0086** — In the commercial probiotic trial, how did dissolved oxygen change relative to nitrite and unionized ammonia?
+- **Q0087** — Từ khảo sát tiêu thụ cá ven biển Bờ Biển Ngà, dự báo số hộ sẽ mua cá nuôi tuần tới ở một thành phố không được khảo sát.
+- **Q0088** — What is the main seafood ingredient described for terasi?
+- **Q0089** — How many respondents came from Bassam and San Pedro respectively in the fish consumption survey?
+- **Q0090** — Which major nutritional components did the Eurythoe study measure to assess the worms as a potential feed ingredient?
+- **Q0091** — Which European catfish rearing system produced fish with higher flesh fat content?
+- **Q0092** — What trade-offs emerge when flesh fat, sensory analysis and growth are considered together in the European catfish RAS comparison?
+- **Q0093** — Which groups of biological indicators were used in the Saprolegnia and florfenicol studies to characterize different kinds of stress in Nile tilapia?
+- **Q0094** — Which comparison groups were used to calculate the reported reductions in TAN and TSS for the combined biofloc-and-ozone treatment?
+- **Q0095** — Bài Eurythoe báo cáo lợi nhuận ròng trên mỗi tấn giun nuôi ở Việt Nam là bao nhiêu?
+- **Q0096** — Which three cage blocks were selected for the Cirata Reservoir case study?
+- **Q0097** — What water temperature range was measured in the Cirata floating-cage study?
+- **Q0098** — Những nghiệm thức nào cho phép nghiên cứu biofloc tách đóng góp của ozone khỏi sự hiện diện của biofloc?
+- **Q0099** — How did gut bacterial species richness differ between wild and farmed common carp?
+- **Q0100** — Dựa trên thí nghiệm cá rô phi ăn hỗn hợp axit amin, kết quả giữ lại dinh dưỡng và tăng trưởng có đủ để kết luận lợi ích đồng đều trên mọi chỉ tiêu hay không?
+- **Q0101** — Which outcomes were measured in both the herbal-additive trial in tilapia fry and the amino-acid trial in juveniles, and what limits a direct comparison?
+- **Q0102** — Ở nghiên cứu glutamine và glutamate, khác biệt về tỷ lệ sống được mô tả giống hay khác với thay đổi về hệ số chuyển đổi thức ăn?
+- **Q0103** — Tại sao việc thay một phần bột cá bằng ấu trùng ruồi lính đen lại làm tăng có ý nghĩa tốc độ tăng trưởng của tôm trong thí nghiệm này?
+- **Q0104** — What cage netting material was reported at Cirata?
+- **Q0105** — Roughly how many flotation drums did each Cirata cage use, depending on its size?
+- **Q0106** — Bài florfenicol khảo sát giai đoạn sau khi ngừng cho ăn thuốc để theo dõi điều gì?
+- **Q0107** — In which carp population was antimicrobial resistance more frequently observed among the bacterial indicators?
+- **Q0108** — Trong thí nghiệm florfenicol, diễn tiến tổn thương mô trong thời gian dùng thuốc và các dấu hiệu hồi phục sau ngừng thuốc phản ánh điều gì?
+- **Q0109** — At what stages of feed evaluation do the Eurythoe and black soldier fly studies provide evidence, from ingredient composition to feeding trials?
+- **Q0110** — Trong nghiên cứu phần mềm phát hiện bệnh cá, các mô hình được so sánh theo các chỉ số hiệu năng nào và mô hình cho kết quả tốt nhất theo báo cáo là gì?
+- **Q0111** — Vì sao bài florfenicol kết luận cả hai liều làm tăng lượng thức ăn tiêu thụ?
+- **Q0112** — Chất chống oxy hóa nhóm carotenoid nào là mục tiêu chiết xuất từ phụ phẩm tôm đỏ và tôm Camarote?
+- **Q0113** — Đối với cá rô phi bột dùng phụ gia thảo dược, các khẩu phần được giữ ở mức bao nhiêu phần trăm protein và lipid?
+- **Q0114** — Trong nghiên cứu terasi, bài báo mô tả các công đoạn nào từ nguyên liệu ban đầu đến lên men?
+- **Q0115** — Ở hệ ghép cá và Spirulina, bài báo mô tả cá phản ứng với Spirulina như nguồn thức ăn ra sao?
+- **Q0116** — Theo bài về biofloc và ozone, hãy nối kết kết quả về hợp chất nitơ và chất rắn lơ lửng với các mốc phát triển của ấu trùng, đồng thời phân biệt phát hiện quan sát được với cơ chế giả định.
+- **Q0117** — Nếu so sánh thử nghiệm Bacillus thương mại trong nước nuôi với thử nghiệm probiotic đa loài ngoài thực địa, mỗi nghiên cứu hỗ trợ kết luận ở điều kiện nào?
+- **Q0118** — So sánh vai trò của RT-PCR và phép nhuộm đồng định vị trong xác định biểu hiện REST.
+- **Q0119** — Trong thử nghiệm độc tính dài hạn trên tôm mysid, tác giả giải thích thế nào về việc atrazine làm giảm đáng kể sinh sản ở mọi nghiệm thức?
+- **Q0120** — Trong thí nghiệm phụ phẩm tôm, hai loài tôm được gọi bằng tên khoa học nào?
+- **Q0121** — Trong thử nghiệm thảo dược trên cá rô phi bột, cá được cho ăn bao nhiêu cữ mỗi ngày và trong bao nhiêu ngày?
+- **Q0122** — Trong bài về tôm Sinodina sống trong hang, bộ chỉ thị phân tử nào được dùng để dựng cây phát sinh?
+- **Q0123** — Ngoài thay đổi hóa học của nước, nhóm ương tôm biofloc phối hợp ozone ghi nhận ảnh hưởng nào đến biến thái từ Zoea II sang Mysis I?
+- **Q0124** — Trong bài phát hiện bệnh cá bằng CNN, cách tạo tập ảnh và các chỉ số đánh giá ảnh hưởng thế nào đến khả năng áp dụng ngoài tập ảnh thử nghiệm?
+- **Q0125** — Trong hai bài về chitosan và tổ hợp cá rô phi–Spirulina, hãy phân biệt xử lý trong hệ nuôi tuần hoàn và xử lý dòng thải theo mục tiêu đo.
+- **Q0126** — Trong khảo sát Cirata, nhiệt độ, pH và oxy hòa tan có được đánh giá giống nhau khi đối chiếu tiêu chuẩn áp dụng cho hai loài cá không?
+- **Q0127** — Sau khi biết nước thải tôm được xử lý bằng ghép cá–tảo, hãy cho biết giá điện chính xác của thiết bị tại trại trong từng tháng thử nghiệm.
+- **Q0128** — Trong bài Sinodina, loài nào được ghi là loài chuẩn của chi?
+- **Q0129** — Nghiên cứu axit glutamic và glutamine dùng mức bổ sung bao nhiêu gam hỗn hợp trên mỗi kilôgam thức ăn?
+- **Q0130** — Nghiên cứu thức ăn ruồi lính đen xây dựng bộ hướng dẫn báo cáo từ hai nguồn bằng chứng nào?
+- **Q0131** — Sau giai đoạn cho ăn florfenicol, chỉ dấu sinh hóa nào được báo cáo vẫn ngoại lệ khi các chỉ dấu ở nhóm 1× hồi phục?
+- **Q0132** — Ở nghiên cứu Hilsa, vì sao sự khác nhau về protein trong huyết thanh có thể gợi ý hướng nghiên cứu thuần hóa nhưng chưa trực tiếp đo được thành công thuần hóa?
+- **Q0133** — Nghiên cứu Atrazine trên tôm mysid và nghiên cứu độc tính thực vật trên Artemia khác nhau thế nào ở chất được thử, sinh vật chỉ thị và ý nghĩa của phép thử?
+- **Q0134** — Trong bài cá da trơn châu Âu, hoạt tính catalase và glutathione peroxidase ở RAS có cùng xu hướng với superoxide dismutase không?
+- **Q0135** — Nghiên cứu cá chép có cho biết định danh cá thể của từng con sau khi chúng được theo dõi đến hết vòng đời không?
+- **Q0136** — Nghiên cứu môi trường nuôi Schizopygopsis younghusbandi dùng ký hiệu nào cho nhóm bể bê tông?
+- **Q0137** — Nhóm cá rô phi ăn hỗn hợp glutamine và glutamate có hiệu quả giữ lại năng lượng và protein thay đổi bao nhiêu phần trăm so với đối chứng?
+- **Q0138** — Trong bài về chất ô nhiễm từ mương ở Sinaloa, nhóm lấy mẫu ở những vị trí hay loại vật mẫu nào để lần theo chất ô nhiễm?
+- **Q0139** — Trong khảo sát Aeromonas tại Ai Cập, tác giả mô tả gan và lách của cá có những biểu hiện mô học gì ở mức khái quát?
+- **Q0140** — Trong nghiên cứu REST, RT-PCR và nhuộm đồng định vị hỗ trợ các kết luận ở hai mức nào?
+- **Q0141** — Đối chiếu khảo sát lồng Cirata với báo cáo khí hậu trên cá hồi Na Uy để nêu điểm chung và khác biệt về phạm vi bằng chứng dùng cho quyết định thích ứng.
+- **Q0142** — Trong khảo sát Bờ Biển Ngà, thành phố có mẫu lớn nhất và nhỏ nhất khác nhau bao nhiêu người trả lời?
+- **Q0143** — Chỉ số cải thiện bao nhiêu phần trăm khi nuôi theo phương pháp mới?
+- **Q0144** — Trong nghiên cứu ghép cá rô phi GIFT và tảo để xử lý nước thải nuôi tôm, loài tảo được sử dụng là gì?
+- **Q0145** — Thí nghiệm florfenicol báo cáo hai mức liều theo khối lượng cá mỗi ngày và thời gian dùng thuốc là bao nhiêu?
+- **Q0146** — Nghiên cứu astaxanthin bố trí xử lý PEF và ASE riêng lẻ và phối hợp thế nào để tách tác động từng công nghệ?
+- **Q0147** — Ở nhóm cá rô phi bổ sung glutamine và glutamate, bài báo nói hệ vi sinh toàn thể thay đổi rõ hay vẫn tương tự đối chứng?
+- **Q0148** — Những dấu hiệu hình thái nào và bằng chứng phát sinh chủng loại nào cùng hỗ trợ xếp loài tôm hang động mới vào Sinodina?
+- **Q0149** — Dữ liệu tiêu thụ cá ở Bờ Biển Ngà và khảo sát lồng nổi Cirata lần lượt cung cấp thông tin nào về phía cầu và phía sản xuất?
+- **Q0150** — Trong thí nghiệm ruồi lính đen, đối chiếu hai khẩu phần theo tốc độ tăng trưởng cá thể và khả năng sống, có thể xếp hạng chúng bằng một chỉ tiêu duy nhất không?
+- **Q0151** — Từ nghiên cứu astaxanthin trên phụ phẩm tôm, có thể xác định mức người tiêu dùng sẵn sàng trả cho một loại sản phẩm chưa được đưa ra thị trường không?
+- **Q0152** — Trong nghiên cứu đáp ứng với florfenicol, thuốc được đưa vào thức ăn hay trực tiếp vào nước nuôi?
+- **Q0153** — Trong điều kiện thu hồi astaxanthin cao nhất được báo cáo, mức thu hồi của tôm đỏ là bao nhiêu microgam trên gam?
+- **Q0154** — Trong thử nghiệm chitosan trong RAS, điều kiện giữa nhóm đối chứng và nhóm xử lý được bố trí thế nào?
+- **Q0155** — Trong nghiên cứu thực địa probiotic đa loài, kết quả được báo cáo về chất lượng nước và năng suất ở cuối kỳ theo dõi là gì?
+- **Q0156** — So với mô tả hiệu quả phân loại, thiết kế phát hiện Vibrio bằng qPCR cung cấp hai loại kiểm chứng nào về độ nhạy và độ đặc hiệu?
+- **Q0157** — Trích xuất astaxanthin từ hai loài tôm và quá trình sản xuất terasi cho thấy hai cách chọn đầu ra giá trị khác nhau ra sao?
+- **Q0158** — Trong nghiên cứu chất ô nhiễm Sinaloa, khoảng nồng độ đo được ở mương và ao chồng lấp thế nào, và môi trường nào có giá trị lớn nhất cao hơn?
+- **Q0159** — Nghiên cứu thiếu oxy ven biển có đưa ra sản lượng hàu thực tế hằng tháng của một trang trại tại Việt Nam trong kịch bản 2071–2100 không?
+- **Q0160** — Nghiên cứu mô tả hình dạng đầu và đuôi của thực khuẩn thể Avs-1 như thế nào?
+- **Q0161** — Tác giả nghiên cứu cá rô phi và Spirulina ghi nhận phần trăm loại bỏ tổng hạt lơ lửng nào ở nhóm phối hợp?
+- **Q0162** — Nghiên cứu cá Schizopygopsis younghusbandi dùng phương pháp gì để khảo sát cộng đồng vi sinh nước nuôi và ruột cá?
+- **Q0163** — Ở thử nghiệm cá rô phi dùng phụ gia thực vật, tác giả ghi nhận khác biệt có ý nghĩa nào về hệ số chuyển đổi thức ăn giữa các khẩu phần?
+- **Q0164** — Trong nghiên cứu độc tính atrazine, kết quả 96 giờ và 28 ngày cho thấy vì sao chọn chỉ tiêu thử nghiệm ảnh hưởng đến kết luận độc tính?
+- **Q0165** — Trong nghiên cứu tôm hang Sinodina và nghiên cứu chọn giống tôm thẻ, dữ liệu phân tử phục vụ những quyết định nào?
+- **Q0166** — Trong kết quả thu phụ phẩm nuôi tôm bằng cá và tảo, tỷ lệ giảm thể tích lắng biofloc và tổng hạt lơ lửng có thể đánh đồng không?
+- **Q0167** — Từ nghiên cứu REST ở cá rô phi đực trưởng thành, hãy định lượng chênh lệch biểu hiện REST giữa cá đực và cá cái cùng tuổi.
+- **Q0168** — Nghiên cứu cá rô phi bổ sung axit amin phân tích biểu hiện IL-10 ở cơ quan nào?
+- **Q0169** — Trong hai kịch bản khí hậu của mô hình thiếu oxy cửa sông, các khoảng năm dự báo gần và xa là gì?
+- **Q0170** — Trong bài về terasi, nghiên cứu mô tả vai trò của quá trình lên men đối với đặc tính thành phẩm ra sao?
+- **Q0171** — Hãy giải thích cách thiết kế lấy mẫu từ mương đến ao rồi tới mẫu tôm giúp nghiên cứu Sinaloa đánh giá đường phơi nhiễm, và điểm nào tác giả còn nêu dưới dạng giả thuyết.
+- **Q0172** — Kết quả về phân tầng và oxy của mô hình cửa sông và kết quả DO tại Cirata là hai dạng bằng chứng nào, và quy mô không gian của chúng khác nhau ra sao?
+- **Q0173** — Các dữ liệu tăng trưởng ở hồ Cirata cho biết mức tăng khối lượng cá trong từng ngày của từng hộ được phỏng vấn là bao nhiêu?
+- **Q0174** — Trong nghiên cứu REST ở cá rô phi đực trưởng thành, ba vùng não lớn nào được khảo sát bằng RT-PCR?
+- **Q0175** — Nghiên cứu hệ vi sinh cá Schizopygopsis younghusbandi theo dõi cá trong bao nhiêu ngày và ở bao nhiêu hệ nuôi?
+- **Q0176** — Nghiên cứu về giun Eurythoe ghi nhận kiểu sinh sản vô tính nào xuất hiện trong quá trình thử thức ăn?
+- **Q0177** — Trong bài ruồi lính đen, kết quả thử nghiệm và tổng quan trước đó giải thích thế nào cho nhu cầu báo cáo nguồn giống côn trùng, xử lý nguyên liệu và thống kê?
+- **Q0178** — Hai nghiên cứu về REST và proteome cá Hilsa liên hệ biểu hiện phân tử với những mô và biến sinh học khác nhau thế nào?
+- **Q0179** — Trong bộ dữ liệu ShrimpDiseaseBD, nhãn nào đại diện cho tôm khỏe?
+- **Q0180** — Khảo sát chất ô nhiễm ở Sinaloa báo cáo hàm lượng chất ô nhiễm thấp nhất và cao nhất trong tôm tính theo khối lượng khô thế nào?
+- **Q0181** — Trong phân tích protein huyết thanh cá Hilsa đực, nhóm khối lượng nào có số protein được nhận diện cao nhất và nhóm nào thấp nhất?
+- **Q0182** — Kết quả về vi sinh nước và vi sinh ruột trong nghiên cứu Schizopygopsis younghusbandi hỗ trợ đến đâu cho mối liên hệ giữa hệ nuôi và tăng trưởng?
+- **Q0183** — Bài qPCR Vibrio và bộ ảnh ShrimpDiseaseBD cung cấp tín hiệu chẩn đoán gì, và mỗi tín hiệu xác định được đối tượng ở mức nào?
+- **Q0184** — Ở khảo sát cá chép tự nhiên và cá chép nuôi, loại mẫu nào dùng để mô tả hệ vi sinh đường ruột?
+- **Q0185** — Trong thí nghiệm biofloc và ozone, tỷ lệ sống cuối của nhóm phối hợp và nhóm nước trong đối chứng là bao nhiêu?
+- **Q0186** — Ở nghiên cứu REST trên cá rô phi đực, vùng nào có biểu hiện REST cao theo kết quả tóm tắt?
+- **Q0187** — Trong khảo sát cá hồi Na Uy, việc một tác động gắn với nhiều yếu tố khí hậu ảnh hưởng thế nào đến cách xây dựng kế hoạch thích ứng?
+- **Q0188** — Từ nghiên cứu Bacillus bản địa và nghiên cứu ghép cá–tảo, hãy phân biệt tác động lên các dạng nitơ trong hệ nuôi với thu hồi dinh dưỡng từ nước thải.
+- **Q0189** — Hệ nuôi cá da trơn châu Âu nào được bài báo gọi tắt là RAS?
+- **Q0190** — Thí nghiệm probiotic thương mại trên tôm thẻ kéo dài bao nhiêu ngày và dùng tổng cộng bao nhiêu con?
+- **Q0191** — Trong nghiên cứu astaxanthin, kết quả năng lực chống oxy hóa có thay đổi nhất quán giữa các dung môi hay phụ thuộc dung môi?
+- **Q0192** — Trong thí nghiệm Eurythoe, loại rau nào được dùng cùng với tảo và thức ăn viên?
+- **Q0193** — Nghiên cứu vi khuẩn Aeromonas ở trại rô phi Ai Cập báo cáo tỷ lệ phân lập trong mẫu cá và mẫu nước lần lượt là bao nhiêu?
+- **Q0194** — Ở nghiên cứu chất ô nhiễm Sinaloa, hàm lượng coliform trong tôm được mô tả thế nào so với nước ao?
+- **Q0195** — Trong nghiên cứu nuôi hàu giảm thiếu oxy, hệ cửa sông nào được dùng để minh họa mô hình?
+- **Q0196** — Trong thử nghiệm atrazine 28 ngày trên tôm mysid, NOEC được báo cáo là bao nhiêu mg hoạt chất/L?
+- **Q0197** — Ở bài mô hình cửa sông, cách kết hợp được đánh giá so với chỉ giảm dinh dưỡng từ đất liền cho kết quả gì về thiếu oxy?
+- **Q0198** — Ở khảo sát Bờ Biển Ngà, loại phiếu thu thập dữ liệu là bảng hỏi cấu trúc hay phỏng vấn mở?
+- **Q0199** — Nồng độ cao nhất trong thử nghiệm atrazine cấp tính trên hàu miền Đông là bao nhiêu mg hoạt chất/L?
+- **Q0200** — Ở thí nghiệm độc tính atrazine dài hạn, tác giả ghi nhận thay đổi nào về sinh sản của tôm mysid trong dải nồng độ được thử?

@@ -1,0 +1,1967 @@
+{
+  "model": "qwen3:4b",
+  "pairs": [
+    [
+      15,
+      16
+    ],
+    [
+      33,
+      34
+    ],
+    [
+      35,
+      36
+    ],
+    [
+      51,
+      52
+    ]
+  ],
+  "results": [
+    {
+      "position": 1,
+      "question": "Cirata dùng loại vật liệu nào làm phao cho phần lớn lồng nuôi nổi?",
+      "expectation": {
+        "intent": "lookup",
+        "status": "clear",
+        "entities": [
+          "Cirata",
+          "lồng nuôi nổi"
+        ],
+        "requirements": [
+          "vật liệu làm phao"
+        ],
+        "constraints": [
+          "phần lớn"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "Cirata",
+          "floating net cage",
+          "material"
+        ],
+        "lexicalQuery": "\"Cirata\" OR \"floating\" OR \"net\" OR \"cage\" OR \"material\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "Cirata",
+          "floating cage",
+          "material"
+        ],
+        "lexicalQuery": "\"Cirata\" OR \"floating\" OR \"cage\" OR \"material\"",
+        "question": "Cirata dùng loại vật liệu nào làm phao cho phần lớn lồng nuôi nổi?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "Cirata"
+          ],
+          "constraints": [],
+          "requirements": [
+            "material for floating cage"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 17637.3338,
+      "afterMs": 20864.2613,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1268,
+        "outputTokens": 98,
+        "loadMs": 8.936
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 2,
+      "question": "What material was used for flotation on most floating fish cages at Cirata?",
+      "expectation": {
+        "intent": "lookup",
+        "status": "clear",
+        "entities": [
+          "Cirata",
+          "floating fish cages"
+        ],
+        "requirements": [
+          "flotation material"
+        ],
+        "constraints": [
+          "most"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "floating fish cages",
+          "Cirata",
+          "flotation material"
+        ],
+        "lexicalQuery": "\"floating\" OR \"fish\" OR \"cages\" OR \"Cirata\" OR \"flotation\" OR \"material\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "floating fish cages",
+          "Cirata",
+          "material used for flotation"
+        ],
+        "lexicalQuery": "\"floating\" OR \"fish\" OR \"cages\" OR \"Cirata\" OR \"material\" OR \"used\" OR \"for\" OR \"flotation\"",
+        "question": "What material was used for flotation on most floating fish cages at Cirata?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "floating fish cages",
+            "Cirata"
+          ],
+          "constraints": [],
+          "requirements": [
+            "material used for flotation"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 2678.557399999998,
+      "afterMs": 19272.2573,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1265,
+        "outputTokens": 107,
+        "loadMs": 10.4564
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 4,
+      "question": "Nghiên cứu tổng quan về cá hồi Đại Tây Dương ở Na Uy ghi nhận bao nhiêu tác động khí hậu và bao nhiêu biện pháp thích ứng?",
+      "expectation": {
+        "intent": "lookup",
+        "status": "clear",
+        "entities": [
+          "cá hồi Đại Tây Dương",
+          "Na Uy"
+        ],
+        "requirements": [
+          "số tác động khí hậu",
+          "số biện pháp thích ứng"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "Atlantic salmon",
+          "Norway",
+          "climate impacts",
+          "adaptation measures"
+        ],
+        "lexicalQuery": "\"Atlantic\" OR \"salmon\" OR \"Norway\" OR \"climate\" OR \"impacts\" OR \"adaptation\" OR \"measures\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "Atlantic salmon",
+          "Norway",
+          "comprehensive review",
+          "climate impacts",
+          "adaptation measures"
+        ],
+        "lexicalQuery": "\"Atlantic\" OR \"salmon\" OR \"Norway\" OR \"comprehensive\" OR \"review\" OR \"climate\" OR \"impacts\" OR \"adaptation\" OR \"measures\"",
+        "question": "Nghiên cứu tổng quan về cá hồi Đại Tây Dương ở Na Uy ghi nhận bao nhiêu tác động khí hậu và bao nhiêu biện pháp thích ứng?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "Nghiên cứu tổng quan về cá hồi Đại Tây Dương ở Na Uy"
+          ],
+          "constraints": [
+            "Na Uy"
+          ],
+          "requirements": [
+            "số lượng tác động khí hậu",
+            "số lượng biện pháp thích ứng"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 2387.5880000000034,
+      "afterMs": 28848.099899999994,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1286,
+        "outputTokens": 159,
+        "loadMs": 8.2144
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 5,
+      "question": "How many climate impacts and adaptation responses did the Atlantic salmon case study in Norway identify?",
+      "expectation": {
+        "intent": "lookup",
+        "status": "clear",
+        "entities": [
+          "Atlantic salmon",
+          "Norway"
+        ],
+        "requirements": [
+          "count climate impacts",
+          "count adaptation responses"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "Atlantic salmon",
+          "Norway",
+          "climate impacts",
+          "adaptation responses",
+          "case study"
+        ],
+        "lexicalQuery": "\"Atlantic\" OR \"salmon\" OR \"Norway\" OR \"climate\" OR \"impacts\" OR \"adaptation\" OR \"responses\" OR \"case\" OR \"study\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "Atlantic salmon",
+          "case study",
+          "Norway",
+          "climate impacts",
+          "adaptation responses"
+        ],
+        "lexicalQuery": "\"Atlantic\" OR \"salmon\" OR \"case\" OR \"study\" OR \"Norway\" OR \"climate\" OR \"impacts\" OR \"adaptation\" OR \"responses\"",
+        "question": "How many climate impacts and adaptation responses did the Atlantic salmon case study in Norway identify?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "Atlantic salmon",
+            "case study in Norway"
+          ],
+          "constraints": [],
+          "requirements": [
+            "number of climate impacts",
+            "number of adaptation responses"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 3063.8512000000046,
+      "afterMs": 21592.224399999992,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1267,
+        "outputTokens": 118,
+        "loadMs": 11.0929
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 7,
+      "question": "Trong thí nghiệm phụ gia thảo dược cho cá rô phi bột, cá được bố trí vào bể ra sao?",
+      "expectation": {
+        "intent": "lookup",
+        "status": "clear",
+        "entities": [
+          "phụ gia thảo dược",
+          "cá rô phi bột"
+        ],
+        "requirements": [
+          "bố trí cá vào bể"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "herbal supplement",
+          "tilapia",
+          "experimental setup",
+          "aquarium arrangement"
+        ],
+        "lexicalQuery": "\"herbal\" OR \"supplement\" OR \"tilapia\" OR \"experimental\" OR \"setup\" OR \"aquarium\" OR \"arrangement\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "fish experiment",
+          "herbal supplement",
+          "carp",
+          "aquarium arrangement"
+        ],
+        "lexicalQuery": "\"fish\" OR \"experiment\" OR \"herbal\" OR \"supplement\" OR \"carp\" OR \"aquarium\" OR \"arrangement\"",
+        "question": "Trong thí nghiệm phụ gia thảo dược cho cá rô phi bột, cá được bố trí vào bể ra sao?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "cá rô phi bột"
+          ],
+          "constraints": [
+            "thí nghiệm phụ gia thảo dược"
+          ],
+          "requirements": [
+            "cách bố trí bể"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 2066.402000000002,
+      "afterMs": 19934.093399999998,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1278,
+        "outputTokens": 137,
+        "loadMs": 10.7123
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 10,
+      "question": "Did the 3% herbal diets change whole-body composition in Nile tilapia fry, and which components were assessed?",
+      "expectation": {
+        "intent": "lookup",
+        "status": "clear",
+        "entities": [
+          "herbal diets",
+          "Nile tilapia fry"
+        ],
+        "requirements": [
+          "effect on whole-body composition",
+          "components assessed"
+        ],
+        "constraints": [
+          "3%"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "3% herbal diets",
+          "whole-body composition",
+          "Nile tilapia fry",
+          "components assessed",
+          "3",
+          "3%"
+        ],
+        "lexicalQuery": "\"3\" OR \"herbal\" OR \"diets\" OR \"whole-body\" OR \"composition\" OR \"Nile\" OR \"tilapia\" OR \"fry\" OR \"components\" OR \"assessed\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "3% herbal diets",
+          "Nile tilapia fry",
+          "whole-body composition",
+          "components assessed",
+          "3",
+          "3%"
+        ],
+        "lexicalQuery": "\"3\" OR \"herbal\" OR \"diets\" OR \"Nile\" OR \"tilapia\" OR \"fry\" OR \"whole-body\" OR \"composition\" OR \"components\" OR \"assessed\"",
+        "question": "Did the 3% herbal diets change whole-body composition in Nile tilapia fry, and which components were assessed?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "Nile tilapia fry"
+          ],
+          "constraints": [
+            "3% herbal diets"
+          ],
+          "requirements": [
+            "change in whole-body composition",
+            "components assessed"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 2633.055699999997,
+      "afterMs": 21864.536299999992,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1273,
+        "outputTokens": 140,
+        "loadMs": 7.8063
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 15,
+      "question": "Hai nghiên cứu xử lý dinh dưỡng bằng sinh vật nuôi ở cửa sông và trong nước thải trại tôm khác nhau thế nào về môi trường và bằng chứng hiệu quả?",
+      "expectation": {
+        "intent": "compare",
+        "status": "verify",
+        "scope": "across_studies",
+        "subjects": [
+          "cửa sông",
+          "nước thải trại tôm"
+        ],
+        "entities": [
+          "sinh vật nuôi",
+          "xử lý dinh dưỡng"
+        ],
+        "criteria": [
+          "môi trường",
+          "bằng chứng hiệu quả"
+        ],
+        "requirements": [
+          "môi trường mỗi nghiên cứu",
+          "bằng chứng hiệu quả xử lý dinh dưỡng mỗi nghiên cứu"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "nutrient processing",
+          "aquaculture",
+          "estuary",
+          "effluent",
+          "shrimp farm",
+          "environmental differences"
+        ],
+        "lexicalQuery": "\"nutrient\" OR \"processing\" OR \"aquaculture\" OR \"estuary\" OR \"effluent\" OR \"shrimp\" OR \"farm\" OR \"environmental\" OR \"differences\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "aquaculture nutrient processing",
+          "river estuary",
+          "shrimp farm effluent",
+          "environmental differences",
+          "efficacy evidence"
+        ],
+        "lexicalQuery": "\"aquaculture\" OR \"nutrient\" OR \"processing\" OR \"river\" OR \"estuary\" OR \"shrimp\" OR \"farm\" OR \"effluent\" OR \"environmental\" OR \"differences\" OR \"efficacy\" OR \"evidence\"",
+        "question": "Hai nghiên cứu xử lý dinh dưỡng bằng sinh vật nuôi ở cửa sông và trong nước thải trại tôm khác nhau thế nào về môi trường và bằng chứng hiệu quả?",
+        "understanding": {
+          "intent": "compare",
+          "entities": [
+            "river estuary",
+            "shrimp farm effluent"
+          ],
+          "constraints": [
+            "nutrient processing"
+          ],
+          "requirements": [
+            "environmental differences",
+            "efficacy evidence"
+          ],
+          "comparison": {
+            "subjects": [
+              "river estuary",
+              "shrimp farm effluent"
+            ],
+            "criteria": [
+              "environmental differences",
+              "efficacy evidence"
+            ],
+            "scope": "across_studies"
+          },
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 2640.3973000000115,
+      "afterMs": 18876.2114,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1288,
+        "outputTokens": 204,
+        "loadMs": 7.9739
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 16,
+      "question": "How do the estuary and shrimp-effluent studies differ in setting and in their evidence for using cultured organisms to remove nutrients?",
+      "expectation": {
+        "intent": "compare",
+        "status": "verify",
+        "scope": "across_studies",
+        "subjects": [
+          "estuary",
+          "shrimp-effluent"
+        ],
+        "entities": [
+          "cultured organisms",
+          "nutrient removal"
+        ],
+        "criteria": [
+          "setting",
+          "evidence of effectiveness"
+        ],
+        "requirements": [
+          "setting for each study",
+          "nutrient removal evidence for each study"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "estuary",
+          "shrimp-effluent",
+          "cultured organisms",
+          "nutrient removal"
+        ],
+        "lexicalQuery": "\"estuary\" OR \"shrimp-effluent\" OR \"cultured\" OR \"organisms\" OR \"nutrient\" OR \"removal\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "estuary study",
+          "shrimp-effluent study",
+          "setting comparison",
+          "cultured organisms",
+          "nutrient removal evidence"
+        ],
+        "lexicalQuery": "\"estuary\" OR \"study\" OR \"shrimp-effluent\" OR \"setting\" OR \"comparison\" OR \"cultured\" OR \"organisms\" OR \"nutrient\" OR \"removal\" OR \"evidence\"",
+        "question": "How do the estuary and shrimp-effluent studies differ in setting and in their evidence for using cultured organisms to remove nutrients?",
+        "understanding": {
+          "intent": "compare",
+          "entities": [
+            "estuary study",
+            "shrimp-effluent study"
+          ],
+          "constraints": [
+            "setting comparison",
+            "evidence for nutrient removal using cultured organisms"
+          ],
+          "requirements": [
+            "differences in setting",
+            "differences in evidence for using cultured organisms to remove nutrients"
+          ],
+          "comparison": {
+            "subjects": [
+              "estuary study",
+              "shrimp-effluent study"
+            ],
+            "criteria": [
+              "setting",
+              "evidence for nutrient removal using cultured organisms"
+            ],
+            "scope": "across_studies"
+          },
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 2540.015999999974,
+      "afterMs": 25601.814999999973,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1275,
+        "outputTokens": 223,
+        "loadMs": 10.5837
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 19,
+      "question": "Hệ tuần hoàn nuôi con nào tăng trưởng tốt hơn vậy?",
+      "expectation": {
+        "intent": "compare",
+        "status": "clarify",
+        "entities": [
+          "hệ tuần hoàn"
+        ],
+        "criteria": [
+          "tăng trưởng"
+        ],
+        "missing": [
+          "đối tượng hoặc phạm vi nghiên cứu",
+          "đối chứng hoặc nhóm so sánh"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "circulatory system",
+          "reproductive growth",
+          "better growth"
+        ],
+        "lexicalQuery": "\"circulatory\" OR \"system\" OR \"reproductive\" OR \"growth\" OR \"better\""
+      },
+      "after": {
+        "method": "fallback",
+        "language": "vi",
+        "lexicalQuery": "\"Hệ\" OR \"tuần\" OR \"hoàn\" OR \"nuôi\" OR \"con\" OR \"nào\" OR \"tăng\" OR \"trưởng\" OR \"tốt\" OR \"hơn\" OR \"vậy\"",
+        "question": "Hệ tuần hoàn nuôi con nào tăng trưởng tốt hơn vậy?",
+        "understanding": {
+          "intent": "compare",
+          "entities": [
+            "hệ tuần hoàn nuôi con"
+          ],
+          "constraints": [],
+          "requirements": [
+            "tăng trưởng tốt hơn"
+          ],
+          "comparison": {
+            "subjects": [
+              "hệ tuần hoàn nuôi con"
+            ],
+            "criteria": [
+              "tăng trưởng"
+            ],
+            "scope": "unspecified"
+          },
+          "ambiguity": {
+            "status": "clarify",
+            "missing": [
+              "cụ thể là hệ tuần hoàn nào của con vật"
+            ],
+            "question": "Bạn đang nói về hệ tuần hoàn của loài động vật nào?"
+          }
+        },
+        "warning": "Automatic keywords unavailable (Invalid keyword response); using original question terms"
+      },
+      "beforeMs": 2459.7710999999836,
+      "afterMs": 16942.133700000002,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1262,
+        "outputTokens": 190,
+        "loadMs": 10.0816
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 21,
+      "question": "Trong bài về ruồi lính đen, nguyên liệu từ côn trùng được dùng để thay thế một phần thành phần nào trong thức ăn tôm thẻ?",
+      "expectation": {
+        "intent": "lookup",
+        "status": "clear",
+        "entities": [
+          "ruồi lính đen",
+          "thức ăn tôm thẻ"
+        ],
+        "requirements": [
+          "thành phần được thay thế"
+        ],
+        "constraints": [
+          "một phần"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "black fly",
+          "insect",
+          "shrimp feed",
+          "component"
+        ],
+        "lexicalQuery": "\"black\" OR \"fly\" OR \"insect\" OR \"shrimp\" OR \"feed\" OR \"component\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "black soldier fly",
+          "insect-based feed",
+          "shrimp feed",
+          "component substitution"
+        ],
+        "lexicalQuery": "\"black\" OR \"soldier\" OR \"fly\" OR \"insect-based\" OR \"feed\" OR \"shrimp\" OR \"component\" OR \"substitution\"",
+        "question": "Trong bài về ruồi lính đen, nguyên liệu từ côn trùng được dùng để thay thế một phần thành phần nào trong thức ăn tôm thẻ?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "ruồi lính đen"
+          ],
+          "constraints": [
+            "côn trùng"
+          ],
+          "requirements": [
+            "thành phần trong thức ăn tôm thẻ được thay thế"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 2050.092900000018,
+      "afterMs": 10808.740499999985,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1284,
+        "outputTokens": 140,
+        "loadMs": 7.8418
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 22,
+      "question": "What component of whiteleg shrimp feed did black soldier fly larvae partially replace?",
+      "expectation": {
+        "intent": "lookup",
+        "status": "clear",
+        "entities": [
+          "black soldier fly larvae",
+          "whiteleg shrimp feed"
+        ],
+        "requirements": [
+          "component replaced"
+        ],
+        "constraints": [
+          "partially"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "whiteleg shrimp feed",
+          "black soldier fly larvae",
+          "partially replace"
+        ],
+        "lexicalQuery": "\"whiteleg\" OR \"shrimp\" OR \"feed\" OR \"black\" OR \"soldier\" OR \"fly\" OR \"larvae\" OR \"partially\" OR \"replace\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "whiteleg shrimp feed",
+          "black soldier fly larvae",
+          "partial replacement"
+        ],
+        "lexicalQuery": "\"whiteleg\" OR \"shrimp\" OR \"feed\" OR \"black\" OR \"soldier\" OR \"fly\" OR \"larvae\" OR \"partial\" OR \"replacement\"",
+        "question": "What component of whiteleg shrimp feed did black soldier fly larvae partially replace?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "whiteleg shrimp feed",
+            "black soldier fly larvae"
+          ],
+          "constraints": [],
+          "requirements": [
+            "component that black soldier fly larvae partially replace in whiteleg shrimp feed"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 2581.676999999996,
+      "afterMs": 21075.611199999985,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1265,
+        "outputTokens": 127,
+        "loadMs": 6.9596
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 23,
+      "question": "Trong thí nghiệm bổ sung probiotic thương mại vào nước nuôi tôm thẻ, mỗi nghiệm thức được lặp lại mấy lần?",
+      "expectation": {
+        "intent": "lookup",
+        "status": "clear",
+        "entities": [
+          "probiotic thương mại",
+          "nước nuôi tôm thẻ"
+        ],
+        "requirements": [
+          "số lần lặp mỗi nghiệm thức"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "commercial probiotic",
+          "shrimp farming",
+          "replication",
+          "experiment"
+        ],
+        "lexicalQuery": "\"commercial\" OR \"probiotic\" OR \"shrimp\" OR \"farming\" OR \"replication\" OR \"experiment\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "commercial probiotic",
+          "shrimp farming",
+          "experimental treatment",
+          "replication count"
+        ],
+        "lexicalQuery": "\"commercial\" OR \"probiotic\" OR \"shrimp\" OR \"farming\" OR \"experimental\" OR \"treatment\" OR \"replication\" OR \"count\"",
+        "question": "Trong thí nghiệm bổ sung probiotic thương mại vào nước nuôi tôm thẻ, mỗi nghiệm thức được lặp lại mấy lần?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "thí nghiệm bổ sung probiotic thương mại vào nước nuôi tôm thẻ"
+          ],
+          "constraints": [
+            "nước nuôi tôm thẻ"
+          ],
+          "requirements": [
+            "số lần lặp lại mỗi nghiệm thức"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 1973.5871000000043,
+      "afterMs": 26056.14050000001,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1277,
+        "outputTokens": 148,
+        "loadMs": 8.4678
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 24,
+      "question": "How many replicates per treatment were used in the commercial probiotic trial in whiteleg shrimp water?",
+      "expectation": {
+        "intent": "lookup",
+        "status": "clear",
+        "entities": [
+          "commercial probiotic",
+          "whiteleg shrimp water"
+        ],
+        "requirements": [
+          "replicates per treatment"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "replicates",
+          "treatment",
+          "commercial probiotic trial",
+          "whiteleg shrimp water"
+        ],
+        "lexicalQuery": "\"replicates\" OR \"treatment\" OR \"commercial\" OR \"probiotic\" OR \"trial\" OR \"whiteleg\" OR \"shrimp\" OR \"water\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "commercial probiotic trial",
+          "whiteleg shrimp",
+          "replicates per treatment"
+        ],
+        "lexicalQuery": "\"commercial\" OR \"probiotic\" OR \"trial\" OR \"whiteleg\" OR \"shrimp\" OR \"replicates\" OR \"per\" OR \"treatment\"",
+        "question": "How many replicates per treatment were used in the commercial probiotic trial in whiteleg shrimp water?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "commercial probiotic trial",
+            "whiteleg shrimp"
+          ],
+          "constraints": [
+            "water"
+          ],
+          "requirements": [
+            "replicates per treatment"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 2173.3332000000228,
+      "afterMs": 25141.191900000005,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1270,
+        "outputTokens": 126,
+        "loadMs": 7.89
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 31,
+      "question": "Hai bài về bột vỏ tôm lên men và chiết astaxanthin tận dụng phụ phẩm tôm theo hai hướng nào, với đầu ra đo được nào?",
+      "expectation": {
+        "intent": "compare",
+        "status": "clear",
+        "scope": "across_studies",
+        "subjects": [
+          "bột vỏ tôm lên men",
+          "chiết astaxanthin"
+        ],
+        "criteria": [
+          "hướng tận dụng",
+          "đầu ra đo được"
+        ],
+        "requirements": [
+          "hướng tận dụng phụ phẩm từng bài",
+          "đầu ra đo được từng bài"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "fermented shrimp shell powder",
+          "astaxanthin extraction",
+          "shrimp byproducts",
+          "utilization methods",
+          "measurable outputs"
+        ],
+        "lexicalQuery": "\"fermented\" OR \"shrimp\" OR \"shell\" OR \"powder\" OR \"astaxanthin\" OR \"extraction\" OR \"byproducts\" OR \"utilization\" OR \"methods\" OR \"measurable\" OR \"outputs\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "fermented shrimp shell powder",
+          "astaxanthin extraction",
+          "shrimp byproducts",
+          "two approaches",
+          "measurable outputs"
+        ],
+        "lexicalQuery": "\"fermented\" OR \"shrimp\" OR \"shell\" OR \"powder\" OR \"astaxanthin\" OR \"extraction\" OR \"byproducts\" OR \"two\" OR \"approaches\" OR \"measurable\" OR \"outputs\"",
+        "question": "Hai bài về bột vỏ tôm lên men và chiết astaxanthin tận dụng phụ phẩm tôm theo hai hướng nào, với đầu ra đo được nào?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "fermented shrimp shell powder",
+            "astaxanthin extraction",
+            "shrimp byproducts"
+          ],
+          "constraints": [
+            "two approaches"
+          ],
+          "requirements": [
+            "measurable outputs"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 2539.680699999997,
+      "afterMs": 21644.270900000003,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1286,
+        "outputTokens": 154,
+        "loadMs": 19.0697
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 32,
+      "question": "How do the shrimp-shell fermentation and astaxanthin extraction papers valorize shrimp by-products, and what outputs do they measure?",
+      "expectation": {
+        "intent": "compare",
+        "status": "clear",
+        "scope": "across_studies",
+        "subjects": [
+          "shrimp-shell fermentation",
+          "astaxanthin extraction"
+        ],
+        "criteria": [
+          "valorization method",
+          "measured outputs"
+        ],
+        "requirements": [
+          "valorization method per paper",
+          "measured outputs per paper"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "shrimp-shell fermentation",
+          "astaxanthin extraction",
+          "shrimp by-products valorization",
+          "outputs measured"
+        ],
+        "lexicalQuery": "\"shrimp-shell\" OR \"fermentation\" OR \"astaxanthin\" OR \"extraction\" OR \"shrimp\" OR \"by-products\" OR \"valorization\" OR \"outputs\" OR \"measured\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "shrimp-shell fermentation",
+          "astaxanthin extraction",
+          "shrimp by-products valorization",
+          "outputs measured"
+        ],
+        "lexicalQuery": "\"shrimp-shell\" OR \"fermentation\" OR \"astaxanthin\" OR \"extraction\" OR \"shrimp\" OR \"by-products\" OR \"valorization\" OR \"outputs\" OR \"measured\"",
+        "question": "How do the shrimp-shell fermentation and astaxanthin extraction papers valorize shrimp by-products, and what outputs do they measure?",
+        "understanding": {
+          "intent": "compare",
+          "entities": [
+            "shrimp-shell fermentation",
+            "astaxanthin extraction"
+          ],
+          "constraints": [
+            "valorization of shrimp by-products"
+          ],
+          "requirements": [
+            "how they valorize shrimp by-products",
+            "outputs measured"
+          ],
+          "comparison": {
+            "subjects": [
+              "shrimp-shell fermentation",
+              "astaxanthin extraction"
+            ],
+            "criteria": [
+              "valorization methods",
+              "measured outputs"
+            ],
+            "scope": "across_studies"
+          },
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 2369.241700000013,
+      "afterMs": 31041.366299999994,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1276,
+        "outputTokens": 206,
+        "loadMs": 6.8307
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 33,
+      "question": "Trong nghiên cứu atrazine, thử nghiệm cấp và dài hạn trên tôm mysid khác nhau thế nào về thời gian và chỉ tiêu đánh giá?",
+      "expectation": {
+        "intent": "compare",
+        "status": "clear",
+        "scope": "within_study",
+        "entities": [
+          "atrazine",
+          "tôm mysid"
+        ],
+        "subjects": [
+          "cấp",
+          "dài hạn"
+        ],
+        "criteria": [
+          "thời gian",
+          "chỉ tiêu đánh giá"
+        ],
+        "requirements": [
+          "thời gian mỗi thử nghiệm",
+          "chỉ tiêu mỗi thử nghiệm"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "atrazine",
+          "acute and chronic tests",
+          "mysis",
+          "time duration",
+          "evaluation criteria"
+        ],
+        "lexicalQuery": "\"atrazine\" OR \"acute\" OR \"and\" OR \"chronic\" OR \"tests\" OR \"mysis\" OR \"time\" OR \"duration\" OR \"evaluation\" OR \"criteria\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "atrazine",
+          "acute and chronic toxicity tests",
+          "mysis shrimp",
+          "exposure duration",
+          "assessment criteria"
+        ],
+        "lexicalQuery": "\"atrazine\" OR \"acute\" OR \"and\" OR \"chronic\" OR \"toxicity\" OR \"tests\" OR \"mysis\" OR \"shrimp\" OR \"exposure\" OR \"duration\" OR \"assessment\" OR \"criteria\"",
+        "question": "Trong nghiên cứu atrazine, thử nghiệm cấp và dài hạn trên tôm mysid khác nhau thế nào về thời gian và chỉ tiêu đánh giá?",
+        "understanding": {
+          "intent": "compare",
+          "entities": [
+            "trials"
+          ],
+          "constraints": [
+            "atrazine"
+          ],
+          "requirements": [
+            "time duration",
+            "assessment criteria"
+          ],
+          "comparison": {
+            "subjects": [
+              "acute toxicity test",
+              "chronic toxicity test"
+            ],
+            "criteria": [
+              "exposure duration",
+              "assessment criteria"
+            ],
+            "scope": "within_study"
+          },
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 2414.2707999999984,
+      "afterMs": 15927.664999999979,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1283,
+        "outputTokens": 185,
+        "loadMs": 8.9648
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 34,
+      "question": "How did the acute and chronic mysid atrazine tests differ in duration and measured endpoints?",
+      "expectation": {
+        "intent": "compare",
+        "status": "clear",
+        "scope": "within_study",
+        "entities": [
+          "mysid",
+          "atrazine"
+        ],
+        "subjects": [
+          "acute",
+          "chronic"
+        ],
+        "criteria": [
+          "duration",
+          "measured endpoints"
+        ],
+        "requirements": [
+          "duration for each test",
+          "endpoints for each test"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "acute mysid atrazine test",
+          "chronic mysid atrazine test",
+          "duration",
+          "measured endpoints"
+        ],
+        "lexicalQuery": "\"acute\" OR \"mysid\" OR \"atrazine\" OR \"test\" OR \"chronic\" OR \"duration\" OR \"measured\" OR \"endpoints\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "acute mysid atrazine test",
+          "chronic mysid atrazine test",
+          "duration comparison",
+          "measured endpoints comparison"
+        ],
+        "lexicalQuery": "\"acute\" OR \"mysid\" OR \"atrazine\" OR \"test\" OR \"chronic\" OR \"duration\" OR \"comparison\" OR \"measured\" OR \"endpoints\"",
+        "question": "How did the acute and chronic mysid atrazine tests differ in duration and measured endpoints?",
+        "understanding": {
+          "intent": "compare",
+          "entities": [
+            "acute mysid atrazine test",
+            "chronic mysid atrazine test"
+          ],
+          "constraints": [
+            "duration",
+            "measured endpoints"
+          ],
+          "requirements": [
+            "duration difference",
+            "measured endpoints difference"
+          ],
+          "comparison": {
+            "subjects": [
+              "acute mysid atrazine test",
+              "chronic mysid atrazine test"
+            ],
+            "criteria": [
+              "duration",
+              "measured endpoints"
+            ],
+            "scope": "within_study"
+          },
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 2876.631800000003,
+      "afterMs": 18024.374699999986,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1268,
+        "outputTokens": 210,
+        "loadMs": 8.2794
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 35,
+      "question": "Mức bổ sung đã dùng trong thí nghiệm là bao nhiêu?",
+      "expectation": {
+        "intent": "lookup",
+        "status": "clarify",
+        "requirements": [
+          "mức bổ sung"
+        ],
+        "missing": [
+          "thí nghiệm hoặc đối tượng bổ sung"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "supplement level",
+          "experiment"
+        ],
+        "lexicalQuery": "\"supplement\" OR \"level\" OR \"experiment\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "supplemental level used in experiment"
+        ],
+        "lexicalQuery": "\"supplemental\" OR \"level\" OR \"used\" OR \"in\" OR \"experiment\"",
+        "question": "Mức bổ sung đã dùng trong thí nghiệm là bao nhiêu?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "thí nghiệm"
+          ],
+          "constraints": [
+            "mức bổ sung"
+          ],
+          "requirements": [
+            "số lượng mức bổ sung"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clarify",
+            "missing": [
+              "which experiment"
+            ],
+            "question": "Bạn có thể nói rõ nghiên cứu, đối tượng hoặc chỉ tiêu bạn đang hỏi không?"
+          }
+        }
+      },
+      "beforeMs": 1985.1135000000068,
+      "afterMs": 24886.086200000005,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1264,
+        "outputTokens": 132,
+        "loadMs": 6.5607
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 36,
+      "question": "How much supplementation did they use in the experiment?",
+      "expectation": {
+        "intent": "lookup",
+        "status": "clarify",
+        "requirements": [
+          "supplementation amount"
+        ],
+        "missing": [
+          "experiment or supplemented entity"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "supplementation",
+          "experiment"
+        ],
+        "lexicalQuery": "\"supplementation\" OR \"experiment\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "supplementation",
+          "experiment"
+        ],
+        "lexicalQuery": "\"supplementation\" OR \"experiment\"",
+        "question": "How much supplementation did they use in the experiment?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [],
+          "constraints": [],
+          "requirements": [
+            "supplementation amount"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clarify",
+            "missing": [
+              "which experiment"
+            ],
+            "question": "Which experiment are you referring to?"
+          }
+        }
+      },
+      "beforeMs": 1939.811299999972,
+      "afterMs": 17718.566199999994,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1260,
+        "outputTokens": 98,
+        "loadMs": 8.1624
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 51,
+      "question": "Tỷ lệ sống của tôm ở nhóm xử lý tốt nhất là bao nhiêu?",
+      "expectation": {
+        "intent": "lookup",
+        "status": "clarify",
+        "entities": [
+          "tôm"
+        ],
+        "requirements": [
+          "tỷ lệ sống"
+        ],
+        "constraints": [
+          "nhóm xử lý tốt nhất"
+        ],
+        "missing": [
+          "thí nghiệm hoặc xử lý"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "survival rate",
+          "best treatment group",
+          "shrimp"
+        ],
+        "lexicalQuery": "\"survival\" OR \"rate\" OR \"best\" OR \"treatment\" OR \"group\" OR \"shrimp\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "best treatment group",
+          "survival rate"
+        ],
+        "lexicalQuery": "\"best\" OR \"treatment\" OR \"group\" OR \"survival\" OR \"rate\"",
+        "question": "Tỷ lệ sống của tôm ở nhóm xử lý tốt nhất là bao nhiêu?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "tôm"
+          ],
+          "constraints": [
+            "best treatment group"
+          ],
+          "requirements": [
+            "survival rate"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clarify",
+            "missing": [
+              "which treatment or trial"
+            ],
+            "question": "Bạn có thể nói rõ nghiên cứu, đối tượng hoặc chỉ tiêu bạn đang hỏi không?"
+          }
+        }
+      },
+      "beforeMs": 2508.3444000000018,
+      "afterMs": 22162.311199999996,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1268,
+        "outputTokens": 140,
+        "loadMs": 7.9934
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 52,
+      "question": "What was the shrimp survival rate in the best-performing treatment group?",
+      "expectation": {
+        "intent": "lookup",
+        "status": "clarify",
+        "entities": [
+          "shrimp"
+        ],
+        "requirements": [
+          "survival rate"
+        ],
+        "constraints": [
+          "best-performing treatment group"
+        ],
+        "missing": [
+          "experiment or treatment"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "shrimp",
+          "survival rate",
+          "best-performing treatment group"
+        ],
+        "lexicalQuery": "\"shrimp\" OR \"survival\" OR \"rate\" OR \"best-performing\" OR \"treatment\" OR \"group\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "shrimp survival rate",
+          "best-performing treatment group"
+        ],
+        "lexicalQuery": "\"shrimp\" OR \"survival\" OR \"rate\" OR \"best-performing\" OR \"treatment\" OR \"group\"",
+        "question": "What was the shrimp survival rate in the best-performing treatment group?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "best-performing treatment group"
+          ],
+          "constraints": [],
+          "requirements": [
+            "shrimp survival rate"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clarify",
+            "missing": [
+              "which treatment or trial"
+            ],
+            "question": "Which treatment or trial is the best-performing group from?"
+          }
+        }
+      },
+      "beforeMs": 2561.1344999999856,
+      "afterMs": 22460.223599999998,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1264,
+        "outputTokens": 118,
+        "loadMs": 12.3102
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 93,
+      "question": "Which groups of biological indicators were used in the Saprolegnia and florfenicol studies to characterize different kinds of stress in Nile tilapia?",
+      "expectation": {
+        "intent": "compare",
+        "status": "clear",
+        "scope": "across_studies",
+        "entities": [
+          "Nile tilapia"
+        ],
+        "subjects": [
+          "Saprolegnia",
+          "florfenicol"
+        ],
+        "criteria": [
+          "biological indicator groups"
+        ],
+        "requirements": [
+          "indicator groups per study"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "biological indicators",
+          "Saprolegnia",
+          "florfenicol",
+          "stress",
+          "Nile tilapia"
+        ],
+        "lexicalQuery": "\"biological\" OR \"indicators\" OR \"Saprolegnia\" OR \"florfenicol\" OR \"stress\" OR \"Nile\" OR \"tilapia\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "Saprolegnia",
+          "florfenicol",
+          "Nile tilapia",
+          "biological indicators",
+          "stress characterization"
+        ],
+        "lexicalQuery": "\"Saprolegnia\" OR \"florfenicol\" OR \"Nile\" OR \"tilapia\" OR \"biological\" OR \"indicators\" OR \"stress\" OR \"characterization\"",
+        "question": "Which groups of biological indicators were used in the Saprolegnia and florfenicol studies to characterize different kinds of stress in Nile tilapia?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "Saprolegnia",
+            "florfenicol",
+            "Nile tilapia"
+          ],
+          "constraints": [
+            "characterize different kinds of stress"
+          ],
+          "requirements": [
+            "groups of biological indicators"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 2982.737700000056,
+      "afterMs": 11078.752700000012,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1279,
+        "outputTokens": 155,
+        "loadMs": 13.0679
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 101,
+      "question": "Which outcomes were measured in both the herbal-additive trial in tilapia fry and the amino-acid trial in juveniles, and what limits a direct comparison?",
+      "expectation": {
+        "intent": "compare",
+        "status": "clear",
+        "scope": "across_studies",
+        "subjects": [
+          "herbal-additive trial",
+          "amino-acid trial"
+        ],
+        "constraints": [
+          "fry",
+          "juveniles"
+        ],
+        "criteria": [
+          "shared measured outcomes",
+          "limits on direct comparison"
+        ],
+        "requirements": [
+          "outcomes measured in both trials",
+          "comparability limits"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "herbal-additive trial",
+          "tilapia fry",
+          "amino-acid trial",
+          "juvenile",
+          "measured outcomes",
+          "direct comparison limits"
+        ],
+        "lexicalQuery": "\"herbal-additive\" OR \"trial\" OR \"tilapia\" OR \"fry\" OR \"amino-acid\" OR \"juvenile\" OR \"measured\" OR \"outcomes\" OR \"direct\" OR \"comparison\" OR \"limits\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "en",
+        "terms": [
+          "herbal-additive trial",
+          "tilapia fry",
+          "amino-acid trial",
+          "juveniles",
+          "measured outcomes",
+          "direct comparison limits"
+        ],
+        "lexicalQuery": "\"herbal-additive\" OR \"trial\" OR \"tilapia\" OR \"fry\" OR \"amino-acid\" OR \"juveniles\" OR \"measured\" OR \"outcomes\" OR \"direct\" OR \"comparison\" OR \"limits\"",
+        "question": "Which outcomes were measured in both the herbal-additive trial in tilapia fry and the amino-acid trial in juveniles, and what limits a direct comparison?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "herbal-additive trial",
+            "tilapia fry",
+            "amino-acid trial",
+            "juveniles"
+          ],
+          "constraints": [
+            "measured outcomes"
+          ],
+          "requirements": [
+            "outcomes measured in both trials",
+            "limits to direct comparison"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 2870.6679000000004,
+      "afterMs": 12419.146200000017,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1282,
+        "outputTokens": 174,
+        "loadMs": 10.0837
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 116,
+      "question": "Theo bài về biofloc và ozone, hãy nối kết kết quả về hợp chất nitơ và chất rắn lơ lửng với các mốc phát triển của ấu trùng, đồng thời phân biệt phát hiện quan sát được với cơ chế giả định.",
+      "expectation": {
+        "intent": "synthesize",
+        "status": "clear",
+        "entities": [
+          "biofloc",
+          "ozone",
+          "hợp chất nitơ",
+          "chất rắn lơ lửng",
+          "mốc phát triển của ấu trùng"
+        ],
+        "requirements": [
+          "liên hệ hợp chất nitơ và chất rắn lơ lửng với mốc phát triển",
+          "phân biệt quan sát với cơ chế giả định"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "biofloc",
+          "ozone",
+          "nitrogen compounds",
+          "turbidity",
+          "larval development stages",
+          "observed findings vs. assumed mechanisms"
+        ],
+        "lexicalQuery": "\"biofloc\" OR \"ozone\" OR \"nitrogen\" OR \"compounds\" OR \"turbidity\" OR \"larval\" OR \"development\" OR \"stages\" OR \"observed\" OR \"findings\" OR \"vs\" OR \"assumed\" OR \"mechanisms\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "biofloc",
+          "ozone",
+          "nitrogen compounds",
+          "turbidity",
+          "larval development stages",
+          "observed findings vs. hypothesized mechanisms"
+        ],
+        "lexicalQuery": "\"biofloc\" OR \"ozone\" OR \"nitrogen\" OR \"compounds\" OR \"turbidity\" OR \"larval\" OR \"development\" OR \"stages\" OR \"observed\" OR \"findings\" OR \"vs\" OR \"hypothesized\" OR \"mechanisms\"",
+        "question": "Theo bài về biofloc và ozone, hãy nối kết kết quả về hợp chất nitơ và chất rắn lơ lửng với các mốc phát triển của ấu trùng, đồng thời phân biệt phát hiện quan sát được với cơ chế giả định.",
+        "understanding": {
+          "intent": "compare",
+          "entities": [
+            "biofloc",
+            "ozone"
+          ],
+          "constraints": [
+            "in the context of larval development"
+          ],
+          "requirements": [
+            "link nitrogen compounds results to larval development milestones",
+            "distinguish observed findings from hypothesized mechanisms"
+          ],
+          "comparison": {
+            "subjects": [
+              "observed findings",
+              "hypothesized mechanisms"
+            ],
+            "criteria": [
+              "nitrogen compounds",
+              "turbidity"
+            ],
+            "scope": "within_study"
+          },
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 3123.8976999999722,
+      "afterMs": 17879.935600000026,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1305,
+        "outputTokens": 219,
+        "loadMs": 8.5989
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 117,
+      "question": "Nếu so sánh thử nghiệm Bacillus thương mại trong nước nuôi với thử nghiệm probiotic đa loài ngoài thực địa, mỗi nghiên cứu hỗ trợ kết luận ở điều kiện nào?",
+      "expectation": {
+        "intent": "compare",
+        "status": "clear",
+        "scope": "across_studies",
+        "subjects": [
+          "Bacillus thương mại",
+          "probiotic đa loài"
+        ],
+        "constraints": [
+          "trong nước nuôi",
+          "ngoài thực địa"
+        ],
+        "criteria": [
+          "điều kiện hỗ trợ kết luận"
+        ],
+        "requirements": [
+          "kết luận và điều kiện hỗ trợ cho từng nghiên cứu"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "commercial Bacillus trial in aquaculture water",
+          "multi-species probiotic field trial",
+          "research conditions comparison"
+        ],
+        "lexicalQuery": "\"commercial\" OR \"Bacillus\" OR \"trial\" OR \"in\" OR \"aquaculture\" OR \"water\" OR \"multi-species\" OR \"probiotic\" OR \"field\" OR \"research\" OR \"conditions\" OR \"comparison\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "commercial Bacillus in aquaculture water",
+          "multi-species probiotic field trial"
+        ],
+        "lexicalQuery": "\"commercial\" OR \"Bacillus\" OR \"in\" OR \"aquaculture\" OR \"water\" OR \"multi-species\" OR \"probiotic\" OR \"field\" OR \"trial\"",
+        "question": "Nếu so sánh thử nghiệm Bacillus thương mại trong nước nuôi với thử nghiệm probiotic đa loài ngoài thực địa, mỗi nghiên cứu hỗ trợ kết luận ở điều kiện nào?",
+        "understanding": {
+          "intent": "compare",
+          "entities": [
+            "commercial Bacillus",
+            "multi-species probiotic"
+          ],
+          "constraints": [
+            "aquaculture water",
+            "field trial"
+          ],
+          "requirements": [
+            "conclusion conditions"
+          ],
+          "comparison": {
+            "subjects": [
+              "commercial Bacillus",
+              "multi-species probiotic"
+            ],
+            "criteria": [
+              "supporting conclusions"
+            ],
+            "scope": "within_study"
+          },
+          "ambiguity": {
+            "status": "clear",
+            "missing": [],
+            "question": null
+          }
+        }
+      },
+      "beforeMs": 2573.2568999999203,
+      "afterMs": 16111.489300000016,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1287,
+        "outputTokens": 182,
+        "loadMs": 9.2284
+      },
+      "previousAnswerStatus": [
+        "answered"
+      ]
+    },
+    {
+      "position": 143,
+      "question": "Chỉ số cải thiện bao nhiêu phần trăm khi nuôi theo phương pháp mới?",
+      "expectation": {
+        "intent": "lookup",
+        "status": "clarify",
+        "requirements": [
+          "phần trăm cải thiện"
+        ],
+        "missing": [
+          "phương pháp mới",
+          "chỉ tiêu cải thiện"
+        ]
+      },
+      "before": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "improvement index",
+          "percentage",
+          "new method"
+        ],
+        "lexicalQuery": "\"improvement\" OR \"index\" OR \"percentage\" OR \"new\" OR \"method\""
+      },
+      "after": {
+        "method": "automatic",
+        "language": "vi",
+        "terms": [
+          "improvement percentage",
+          "new method"
+        ],
+        "lexicalQuery": "\"improvement\" OR \"percentage\" OR \"new\" OR \"method\"",
+        "question": "Chỉ số cải thiện bao nhiêu phần trăm khi nuôi theo phương pháp mới?",
+        "understanding": {
+          "intent": "lookup",
+          "entities": [
+            "phương pháp mới"
+          ],
+          "constraints": [],
+          "requirements": [
+            "improvement percentage"
+          ],
+          "comparison": null,
+          "ambiguity": {
+            "status": "clarify",
+            "missing": [
+              "which improvement metric"
+            ],
+            "question": "Bạn có thể nói rõ nghiên cứu, đối tượng hoặc chỉ tiêu bạn đang hỏi không?"
+          }
+        }
+      },
+      "beforeMs": 2293.168799999985,
+      "afterMs": 18762.4195,
+      "trace": {
+        "start": "unknown",
+        "inputTokens": 1267,
+        "outputTokens": 130,
+        "loadMs": 22.1535
+      },
+      "previousAnswerStatus": [
+        "insufficient_evidence"
+      ]
+    }
+  ]
+}

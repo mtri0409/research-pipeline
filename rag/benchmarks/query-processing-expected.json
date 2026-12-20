@@ -1,0 +1,32 @@
+{
+  "pairs": [[15, 16], [33, 34], [35, 36], [51, 52]],
+  "regression": [1, 2, 4, 5, 7, 10, 21, 22, 23, 24],
+  "cases": {
+    "1": {"intent":"lookup","status":"clear","entities":["Cirata","lồng nuôi nổi"],"requirements":["vật liệu làm phao"],"constraints":["phần lớn"]},
+    "2": {"intent":"lookup","status":"clear","entities":["Cirata","floating fish cages"],"requirements":["flotation material"],"constraints":["most"]},
+    "4": {"intent":"lookup","status":"clear","entities":["cá hồi Đại Tây Dương","Na Uy"],"requirements":["số tác động khí hậu","số biện pháp thích ứng"]},
+    "5": {"intent":"lookup","status":"clear","entities":["Atlantic salmon","Norway"],"requirements":["count climate impacts","count adaptation responses"]},
+    "7": {"intent":"lookup","status":"clear","entities":["phụ gia thảo dược","cá rô phi bột"],"requirements":["bố trí cá vào bể"]},
+    "10": {"intent":"lookup","status":"clear","entities":["herbal diets","Nile tilapia fry"],"requirements":["effect on whole-body composition","components assessed"],"constraints":["3%"]},
+    "15": {"intent":"compare","status":"verify","scope":"across_studies","subjects":["cửa sông","nước thải trại tôm"],"entities":["sinh vật nuôi","xử lý dinh dưỡng"],"criteria":["môi trường","bằng chứng hiệu quả"],"requirements":["môi trường mỗi nghiên cứu","bằng chứng hiệu quả xử lý dinh dưỡng mỗi nghiên cứu"]},
+    "16": {"intent":"compare","status":"verify","scope":"across_studies","subjects":["estuary","shrimp-effluent"],"entities":["cultured organisms","nutrient removal"],"criteria":["setting","evidence of effectiveness"],"requirements":["setting for each study","nutrient removal evidence for each study"]},
+    "19": {"intent":"compare","status":"clarify","entities":["hệ tuần hoàn"],"criteria":["tăng trưởng"],"missing":["đối tượng hoặc phạm vi nghiên cứu","đối chứng hoặc nhóm so sánh"]},
+    "21": {"intent":"lookup","status":"clear","entities":["ruồi lính đen","thức ăn tôm thẻ"],"requirements":["thành phần được thay thế"],"constraints":["một phần"]},
+    "22": {"intent":"lookup","status":"clear","entities":["black soldier fly larvae","whiteleg shrimp feed"],"requirements":["component replaced"],"constraints":["partially"]},
+    "23": {"intent":"lookup","status":"clear","entities":["probiotic thương mại","nước nuôi tôm thẻ"],"requirements":["số lần lặp mỗi nghiệm thức"]},
+    "24": {"intent":"lookup","status":"clear","entities":["commercial probiotic","whiteleg shrimp water"],"requirements":["replicates per treatment"]},
+    "31": {"intent":"compare","status":"clear","scope":"across_studies","subjects":["bột vỏ tôm lên men","chiết astaxanthin"],"criteria":["hướng tận dụng","đầu ra đo được"],"requirements":["hướng tận dụng phụ phẩm từng bài","đầu ra đo được từng bài"]},
+    "32": {"intent":"compare","status":"clear","scope":"across_studies","subjects":["shrimp-shell fermentation","astaxanthin extraction"],"criteria":["valorization method","measured outputs"],"requirements":["valorization method per paper","measured outputs per paper"]},
+    "33": {"intent":"compare","status":"clear","scope":"within_study","entities":["atrazine","tôm mysid"],"subjects":["cấp","dài hạn"],"criteria":["thời gian","chỉ tiêu đánh giá"],"requirements":["thời gian mỗi thử nghiệm","chỉ tiêu mỗi thử nghiệm"]},
+    "34": {"intent":"compare","status":"clear","scope":"within_study","entities":["mysid","atrazine"],"subjects":["acute","chronic"],"criteria":["duration","measured endpoints"],"requirements":["duration for each test","endpoints for each test"]},
+    "35": {"intent":"lookup","status":"clarify","requirements":["mức bổ sung"],"missing":["thí nghiệm hoặc đối tượng bổ sung"]},
+    "36": {"intent":"lookup","status":"clarify","requirements":["supplementation amount"],"missing":["experiment or supplemented entity"]},
+    "51": {"intent":"lookup","status":"clarify","entities":["tôm"],"requirements":["tỷ lệ sống"],"constraints":["nhóm xử lý tốt nhất"],"missing":["thí nghiệm hoặc xử lý"]},
+    "52": {"intent":"lookup","status":"clarify","entities":["shrimp"],"requirements":["survival rate"],"constraints":["best-performing treatment group"],"missing":["experiment or treatment"]},
+    "93": {"intent":"compare","status":"clear","scope":"across_studies","entities":["Nile tilapia"],"subjects":["Saprolegnia","florfenicol"],"criteria":["biological indicator groups"],"requirements":["indicator groups per study"]},
+    "101": {"intent":"compare","status":"clear","scope":"across_studies","subjects":["herbal-additive trial","amino-acid trial"],"constraints":["fry","juveniles"],"criteria":["shared measured outcomes","limits on direct comparison"],"requirements":["outcomes measured in both trials","comparability limits"]},
+    "116": {"intent":"synthesize","status":"clear","entities":["biofloc","ozone","hợp chất nitơ","chất rắn lơ lửng","mốc phát triển của ấu trùng"],"requirements":["liên hệ hợp chất nitơ và chất rắn lơ lửng với mốc phát triển","phân biệt quan sát với cơ chế giả định"]},
+    "117": {"intent":"compare","status":"clear","scope":"across_studies","subjects":["Bacillus thương mại","probiotic đa loài"],"constraints":["trong nước nuôi","ngoài thực địa"],"criteria":["điều kiện hỗ trợ kết luận"],"requirements":["kết luận và điều kiện hỗ trợ cho từng nghiên cứu"]},
+    "143": {"intent":"lookup","status":"clarify","requirements":["phần trăm cải thiện"],"missing":["phương pháp mới","chỉ tiêu cải thiện"]}
+  }
+}

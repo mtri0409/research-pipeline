@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "Q0001",
+    "question": "Cirata dùng loại vật liệu nào làm phao cho phần lớn lồng nuôi nổi?",
+    "category": "A",
+    "language": "vi",
+    "difficulty": "easy",
+    "split": "development",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "Phần lớn người nuôi dùng phuy nhựa.",
+    "required_facts": [
+      "Phuy nhựa / plastic drums"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.9734/ajfar/2026/v28i101176",
+            "pdf_page": 6,
+            "section": "Results",
+            "excerpt": "Most cultivators use plastic drums with a capacity of 200 litres",
+            "source_pdf": "10.9734_ajfar_2026_v28i101176.pdf",
+            "source_pdf_sha256": "b36c5d67fdfe6050bd529489c3a630026ea81d7c7dc65920b44e7d85e646679e",
+            "semantic_chunk_ids": [
+              "document_10_9734_ajfar_2026_v28i101176_58a10dcbf172:SEM_0032"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": "P001",
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đã đối chiếu câu trả lời với phần văn bản của trang PDF gốc. Bằng chứng lấy từ câu văn."
+  },
+  {
+    "id": "Q0002",
+    "question": "What material was used for flotation on most floating fish cages at Cirata?",
+    "category": "A",
+    "language": "en",
+    "difficulty": "easy",
+    "split": "development",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "Most farmers used plastic drums.",
+    "required_facts": [
+      "Phuy nhựa / plastic drums"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.9734/ajfar/2026/v28i101176",
+            "pdf_page": 6,
+            "section": "Results",
+            "excerpt": "Most cultivators use plastic drums with a capacity of 200 litres",
+            "source_pdf": "10.9734_ajfar_2026_v28i101176.pdf",
+            "source_pdf_sha256": "b36c5d67fdfe6050bd529489c3a630026ea81d7c7dc65920b44e7d85e646679e",
+            "semantic_chunk_ids": [
+              "document_10_9734_ajfar_2026_v28i101176_58a10dcbf172:SEM_0032"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": "P001",
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đã đối chiếu câu trả lời với phần văn bản của trang PDF gốc. Bằng chứng lấy từ câu văn."
+  },
+  {
+    "id": "Q0003",
+    "question": "Khảo sát về chấp nhận cá nuôi ở ven biển Bờ Biển Ngà thực hiện tại những thành phố nào?",
+    "category": "A",
+    "language": "vi",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "Adiaké, Bassam, Grand-Béréby và San Pedro.",
+    "required_facts": [
+      "Adiaké, Bassam, Grand-Béréby, San Pedro"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.9734/arrb/2026/v41i72418",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "four coastal cities: Adiaké, Bassam, Grand-Béréby, and San Pedro",
+            "source_pdf": "10.9734_arrb_2026_v41i72418.pdf",
+            "source_pdf_sha256": "a3410d195c3a466bad72314e34eee35191cca88828c6dc8e9e8e3bafe9905368",
+            "semantic_chunk_ids": [
+              "document_10_9734_arrb_2026_v41i72418_c4cc76935f3b:SEM_0006"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": null,
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đã đối chiếu câu trả lời với phần văn bản của trang PDF gốc. Bằng chứng lấy từ câu văn."
+  },
+  {
+    "id": "Q0004",
+    "question": "Nghiên cứu tổng quan về cá hồi Đại Tây Dương ở Na Uy ghi nhận bao nhiêu tác động khí hậu và bao nhiêu biện pháp thích ứng?",
+    "category": "B",
+    "language": "vi",
+    "difficulty": "easy",
+    "split": "validation",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "45 tác động và 101 biện pháp thích ứng.",
+    "required_facts": [
+      "45 tác động / impacts",
+      "101 biện pháp / responses"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1371/journal.pclm.0000017",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "a total of 45 impacts and 101 adaptation responses were identified",
+            "source_pdf": "10.1371_journal.pclm.0000017.pdf",
+            "source_pdf_sha256": "7c13f0b746664b6a6edccab8dc52726957841067f8bcddcdd9fa969e9c94da8d",
+            "semantic_chunk_ids": [
+              "document_10_1371_journal_pclm_0000017_52dce30f18c9:SEM_0003"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": "P002",
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đã đối chiếu câu trả lời với phần văn bản của trang PDF gốc. Bằng chứng lấy từ câu văn."
+  },
+  {
+    "id": "Q0005",
+    "question": "How many climate impacts and adaptation responses did the Atlantic salmon case study in Norway identify?",
+    "category": "B",
+    "language": "en",
+    "difficulty": "easy",
+    "split": "validation",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "45 impacts and 101 adaptation responses.",
+    "required_facts": [
+      "45 tác động / impacts",
+      "101 biện pháp / responses"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1371/journal.pclm.0000017",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "a total of 45 impacts and 101 adaptation responses were identified",
+            "source_pdf": "10.1371_journal.pclm.0000017.pdf",
+            "source_pdf_sha256": "7c13f0b746664b6a6edccab8dc52726957841067f8bcddcdd9fa969e9c94da8d",
+            "semantic_chunk_ids": [
+              "document_10_1371_journal_pclm_0000017_52dce30f18c9:SEM_0003"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": "P002",
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đã đối chiếu câu trả lời với phần văn bản của trang PDF gốc. Bằng chứng lấy từ câu văn."
+  },
+  {
+    "id": "Q0006",
+    "question": "Mức cao nhất trong khoảng nồng độ chất ô nhiễm được báo cáo cho nước mương và nước ao ở trại tôm Sinaloa là bao nhiêu?",
+    "category": "B",
+    "language": "vi",
+    "difficulty": "easy",
+    "split": "test",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "Nước mương: 453 ng/L. Nước ao nuôi: 177 ng/L.",
+    "required_facts": [
+      "Nước mương 453 ng/L",
+      "Nước ao 177 ng/L"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.12911/22998993/157648",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "453 ng L-1. The pond water of the shrimp farm contained concentrations between <10 ng L-1 and 177 ng L-1",
+            "source_pdf": "10.12911_22998993_157648.pdf",
+            "source_pdf_sha256": "e189fc3b340cd44df128338156c670c274ef8c221e9bfc43c34da9caba9aa76d",
+            "semantic_chunk_ids": [
+              "document_10_12911_22998993_157648_8e7de2f61848:SEM_0003"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": null,
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đã đối chiếu câu trả lời với phần văn bản của trang PDF gốc. Bằng chứng lấy từ câu văn."
+  },
+  {
+    "id": "Q0007",
+    "question": "Trong thí nghiệm phụ gia thảo dược cho cá rô phi bột, cá được bố trí vào bể ra sao?",
+    "category": "C",
+    "language": "vi",
+    "difficulty": "medium",
+    "split": "development",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "180 cá được phân ngẫu nhiên vào 12 bể nhựa, mỗi bể 50 L và có 15 cá.",
+    "required_facts": [
+      "180 cá",
+      "Phân ngẫu nhiên",
+      "12 bể nhựa, 50 L/bể, 15 cá/bể"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.22271/fish.2021.v9.i1e.2426",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "randomly distributed in 12 plastic tanks (50 L / tank) at a density of 15 fish per tank",
+            "source_pdf": "10.22271_fish.2021.v9.i1e.2426.pdf",
+            "source_pdf_sha256": "4604e3cf5a4e88710da21347c6ee7bc78580ca3944cc1e500651e285a02a2af6",
+            "semantic_chunk_ids": [
+              "document_10_22271_fish_2021_v9_i1e_2426_4110b2bcff5c:SEM_0011"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      },
+      {
+        "id": "E02",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.22271/fish.2021.v9.i1e.2426",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "hundred and eighty (180) Nile tilapia fry",
+            "source_pdf": "10.22271_fish.2021.v9.i1e.2426.pdf",
+            "source_pdf_sha256": "4604e3cf5a4e88710da21347c6ee7bc78580ca3944cc1e500651e285a02a2af6",
+            "semantic_chunk_ids": [
+              "document_10_22271_fish_2021_v9_i1e_2426_4110b2bcff5c:SEM_0011"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": null,
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đã đối chiếu câu trả lời với phần văn bản của trang PDF gốc. Bằng chứng lấy từ câu văn."
+  },
+  {
+    "id": "Q0008",
+    "question": "How did the astaxanthin study measure extract content and characterize carotenoid profiles?",
+    "category": "C",
+    "language": "en",
+    "difficulty": "medium",
+    "split": "development",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "Astaxanthin content was measured by spectrophotometry and HPLC. Carotenoid profiles were characterized by HPLC.",
+    "required_facts": [
+      "Spectrophotometry and HPLC for astaxanthin",
+      "HPLC for carotenoid profiles"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.3390/antiox12020406",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "determined by both spectrophotometric and HPLC assays, being the determination of the carotenoid proﬁles performed by HPLC analysis",
+            "source_pdf": "10.3390_antiox12020406.pdf",
+            "source_pdf_sha256": "f96abea9d04e26ec0aa0d045acb9e240097d9c502f1b8a63796cec1629ea8ae3",
+            "semantic_chunk_ids": [
+              "document_10_3390_antiox12020406_3f824d4a27ea:SEM_0003"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": null,
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đã đối chiếu câu trả lời với phần văn bản của trang PDF gốc. Bằng chứng lấy từ câu văn."
+  },
+  {
+    "id": "Q0009",
+    "question": "Ở nước thải nuôi tôm, bài phối hợp cá rô phi và Spirulina quy vai trò xử lý chất lơ lửng và dinh dưỡng hòa tan cho từng thành phần như thế nào?",
+    "category": "D",
+    "language": "vi",
+    "difficulty": "medium",
+    "split": "validation",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "Cá rô phi giúp loại chất hữu cơ lơ lửng. Bổ sung Spirulina hỗ trợ loại nitơ và phospho hòa tan.",
+    "required_facts": [
+      "Rô phi: chất hữu cơ lơ lửng",
+      "Spirulina: N và P hòa tan"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.3390/fishes9120490",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "tilapia effectively removes suspended organic matter from water. Introducing Spirulina into this water body aids in the removal of soluble nitrogen and phosphorus from the effluent",
+            "source_pdf": "10.3390_fishes9120490.pdf",
+            "source_pdf_sha256": "c3ec02dbe871bd50b5c261404a8ab209744c87a0b1a25b1c0d4fde59dec52f26",
+            "semantic_chunk_ids": [
+              "document_10_3390_fishes9120490_28fd17c4f44a:SEM_0003"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": null,
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đã đối chiếu câu trả lời với phần văn bản của trang PDF gốc. Bằng chứng lấy từ câu văn."
+  },
+  {
+    "id": "Q0010",
+    "question": "Did the 3% herbal diets change whole-body composition in Nile tilapia fry, and which components were assessed?",
+    "category": "D",
+    "language": "en",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "No impact was reported on dry matter, ash, crude protein or whole-body fat for the three 3% diets.",
+    "required_facts": [
+      "No reported impact at 3%",
+      "Dry matter, ash, crude protein, whole-body fat"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.22271/fish.2021.v9.i1e.2426",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "had no impact on the dry matter, ash, crude protein and whole-body fat",
+            "source_pdf": "10.22271_fish.2021.v9.i1e.2426.pdf",
+            "source_pdf_sha256": "4604e3cf5a4e88710da21347c6ee7bc78580ca3944cc1e500651e285a02a2af6",
+            "semantic_chunk_ids": [
+              "document_10_22271_fish_2021_v9_i1e_2426_4110b2bcff5c:SEM_0011"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": null,
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đã đối chiếu câu trả lời với phần văn bản của trang PDF gốc. Bằng chứng lấy từ câu văn."
+  },
+  {
+    "id": "Q0011",
+    "question": "Trong thử nghiệm atrazine kéo dài 28 ngày, thay đổi nào ở tôm mysid làm cơ sở xác định nồng độ thấp nhất có tác động quan sát được?",
+    "category": "D",
+    "language": "vi",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "Kích thước cơ thể giảm. LOEC là 0,50 mg hoạt chất/L trong thử nghiệm 28 ngày.",
+    "required_facts": [
+      "Giảm kích thước cơ thể",
+      "LOEC 0,50 mg hoạt chất/L trong 28 ngày"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1007/s11270-021-05075-6",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "After 28 days of exposure to up to 1.1 mg a.i./L, there were no effects on survival or reproduction. The LOEC was 0.50 mg a.i./L, based on reduced body size",
+            "source_pdf": "10.1007_s11270-021-05075-6.pdf",
+            "source_pdf_sha256": "583bc0d70f9ef54c6a3e862cfa74d0fedfe1b87f9699939cf93981f053d1be18",
+            "semantic_chunk_ids": [
+              "document_10_1007_s11270_021_05075_6_57a1441035f5:SEM_0001"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": null,
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đã đối chiếu câu trả lời với phần văn bản của trang PDF gốc. Bằng chứng lấy từ câu văn."
+  },
+  {
+    "id": "Q0012",
+    "question": "Vì sao đọc riêng chỉ số sản xuất có thể bỏ sót bất lợi về tăng trưởng trong thí nghiệm cho tôm ăn ấu trùng ruồi lính đen?",
+    "category": "E",
+    "language": "vi",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "Chỉ số sản xuất lấy tổng khối lượng tôm sống chia cho số tôm thả ban đầu nên phụ thuộc cả tăng trưởng và sống sót. Nhóm ăn ấu trùng tăng trưởng chậm hơn có ý nghĩa thống kê, trong khi chỉ số sản xuất giữa hai nhóm không khác có ý nghĩa. Bài ghi nhận một bể đối chứng có tỷ lệ chết cao hơn và nêu đây có thể là yếu tố ảnh hưởng đến chỉ số.",
+    "required_facts": [
+      "Công thức chỉ số sản xuất",
+      "Tăng trưởng thấp hơn có ý nghĩa, chỉ số sản xuất không khác có ý nghĩa",
+      "Tử vong ở một bể đối chứng có thể ảnh hưởng chỉ số"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1007/s10499-024-01769-w",
+            "pdf_page": 9,
+            "section": "Methods",
+            "excerpt": "production index in g (total weight of surviving shrimp / number of shrimp stocked)",
+            "source_pdf": "10.1007_s10499-024-01769-w.pdf",
+            "source_pdf_sha256": "a6684876bd6295edef641bf6c6c36eea99f977b2c619139b3d1583824bedcca8",
+            "semantic_chunk_ids": [
+              "document_10_1007_s10499_024_01769_w_939c0db55ee6:SEM_0017"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      },
+      {
+        "id": "E02",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1007/s10499-024-01769-w",
+            "pdf_page": 17,
+            "section": "Discussion",
+            "excerpt": "significantly lower growth rate. Nonetheless, when the production index was considered, the groups were not significantly different",
+            "source_pdf": "10.1007_s10499-024-01769-w.pdf",
+            "source_pdf_sha256": "a6684876bd6295edef641bf6c6c36eea99f977b2c619139b3d1583824bedcca8",
+            "semantic_chunk_ids": [
+              "document_10_1007_s10499_024_01769_w_939c0db55ee6:SEM_0036"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      },
+      {
+        "id": "E03",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1007/s10499-024-01769-w",
+            "pdf_page": 17,
+            "section": "Discussion",
+            "excerpt": "due to increased mortality in one of the four tanks",
+            "source_pdf": "10.1007_s10499-024-01769-w.pdf",
+            "source_pdf_sha256": "a6684876bd6295edef641bf6c6c36eea99f977b2c619139b3d1583824bedcca8",
+            "semantic_chunk_ids": [
+              "document_10_1007_s10499_024_01769_w_939c0db55ee6:SEM_0036"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": null,
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đối chiếu từng trích đoạn trên trang PDF gốc; cách diễn giải nhiều đoạn cần rà độc lập trước khi khóa bộ."
+  },
+  {
+    "id": "Q0013",
+    "question": "Khi giun Eurythoe tự phân mảnh, nhóm nghiên cứu xử lý các mảnh ra sao khi tính tăng trưởng? Kết quả giữa nhóm thức ăn viên, rau bina và tảo theo dõi được thế nào?",
+    "category": "E",
+    "language": "vi",
+    "difficulty": "hard",
+    "split": "validation",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "Tốc độ tăng trưởng riêng được tính từ tổng các mảnh trong cùng đơn vị lặp. Eurythoe spec. 1 ở nhóm đối chứng ăn viên tăng trưởng nhẹ trong 90 ngày, còn nhóm rau bina và tảo nhìn chung giảm khối lượng.",
+    "required_facts": [
+      "Cộng các mảnh theo đơn vị lặp",
+      "Spec. 1: thức ăn viên tăng nhẹ trong 90 ngày",
+      "Rau bina và tảo nhìn chung giảm khối lượng"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1007/s10499-025-02407-9",
+            "pdf_page": 6,
+            "section": "Methods",
+            "excerpt": "The SGR was quantified based on the sum of all fragments of the respective replicate",
+            "source_pdf": "10.1007_s10499-025-02407-9.pdf",
+            "source_pdf_sha256": "0223e4c8558d15032368c81b75722380088acc84476ef1c72bab5ee2ffac6298",
+            "semantic_chunk_ids": [
+              "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0015"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      },
+      {
+        "id": "E02",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1007/s10499-025-02407-9",
+            "pdf_page": 8,
+            "section": "Results — Feeding experiment",
+            "excerpt": "E. spec. 1 of the control increased slightly in their growth over 90 days (Fig. 4A), compared to worms fed with spinach and algae that overall lost weight",
+            "source_pdf": "10.1007_s10499-025-02407-9.pdf",
+            "source_pdf_sha256": "0223e4c8558d15032368c81b75722380088acc84476ef1c72bab5ee2ffac6298",
+            "semantic_chunk_ids": [
+              "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0025"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      },
+      {
+        "id": "E03",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1007/s10499-025-02407-9",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "group fed with a control of pellets",
+            "source_pdf": "10.1007_s10499-025-02407-9.pdf",
+            "source_pdf_sha256": "0223e4c8558d15032368c81b75722380088acc84476ef1c72bab5ee2ffac6298",
+            "semantic_chunk_ids": [
+              "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0002"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": null,
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đối chiếu từng trích đoạn trên trang PDF gốc; cách diễn giải nhiều đoạn cần rà độc lập trước khi khóa bộ."
+  },
+  {
+    "id": "Q0014",
+    "question": "Tại sao cắt nguồn dinh dưỡng từ đất liền vẫn chưa đủ để chống thiếu oxy trong kịch bản khí hậu của nghiên cứu cửa sông, và nuôi hàu giúp bổ sung ở khâu nào?",
+    "category": "E",
+    "language": "vi",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "Phân tầng cột nước mạnh lên làm suy giảm bổ sung oxy và có thể triệt tiêu lợi ích oxy hóa từ cắt dinh dưỡng. Nuôi hàu là biện pháp bổ sung giúp loại dinh dưỡng và giảm suy kiệt oxy theo nghiên cứu.",
+    "required_facts": [
+      "Phân tầng hạn chế bù oxy",
+      "Nuôi hàu bổ sung loại dinh dưỡng và giảm suy kiệt oxy"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1021/acs.est.5c06682",
+            "pdf_page": 6,
+            "section": "Results and Discussion",
+            "excerpt": "increased stratification offsets oxygenation gains from nutrient reductions",
+            "source_pdf": "10.1021_acs.est.5c06682.pdf",
+            "source_pdf_sha256": "078adcc3b71d6e88a8a9e5c583488cbd272d168e16ca29a1f4b51db567bd75f3",
+            "semantic_chunk_ids": [
+              "document_10_1021_acs_est_5c06682_aec8bfb9dd02:SEM_0020"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      },
+      {
+        "id": "E02",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1021/acs.est.5c06682",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "oyster aquaculture can serve as an effective complementary strategy to remove nutrients and combat oxygen depletion",
+            "source_pdf": "10.1021_acs.est.5c06682.pdf",
+            "source_pdf_sha256": "078adcc3b71d6e88a8a9e5c583488cbd272d168e16ca29a1f4b51db567bd75f3",
+            "semantic_chunk_ids": [
+              "document_10_1021_acs_est_5c06682_aec8bfb9dd02:SEM_0004"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": null,
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đối chiếu từng trích đoạn trên trang PDF gốc; cách diễn giải nhiều đoạn cần rà độc lập trước khi khóa bộ."
+  },
+  {
+    "id": "Q0015",
+    "question": "Hai nghiên cứu xử lý dinh dưỡng bằng sinh vật nuôi ở cửa sông và trong nước thải trại tôm khác nhau thế nào về môi trường và bằng chứng hiệu quả?",
+    "category": "F",
+    "language": "vi",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "Nghiên cứu cửa sông–thềm lục địa kết hợp đo thực địa với mô hình vật lý–sinh địa hóa và đánh giá nuôi hàu như phương án bổ sung để giảm dinh dưỡng và thiếu oxy theo kịch bản khí hậu. Nghiên cứu nước thải tôm biển không thay nước đánh giá trực tiếp tổ hợp cá rô phi và Spirulina, ghi nhận nhóm phối hợp loại 26,3% phosphate và 20,8% phospho tổng.",
+    "required_facts": [
+      "Cửa sông: đo thực địa + mô hình, nuôi hàu giảm dinh dưỡng và thiếu oxy / estuary: field + model, oysters as complementary mitigation",
+      "Nước thải tôm không thay nước: cá rô phi + Spirulina, phosphate 26.3% và P tổng 20.8% / shrimp effluent: tilapia + Spirulina, phosphate 26.3% and total P 20.8%"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1021/acs.est.5c06682",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "combine field measurements with a coast-resolved physical- biogeochemical model",
+            "source_pdf": "10.1021_acs.est.5c06682.pdf",
+            "source_pdf_sha256": "078adcc3b71d6e88a8a9e5c583488cbd272d168e16ca29a1f4b51db567bd75f3",
+            "semantic_chunk_ids": [
+              "document_10_1021_acs_est_5c06682_aec8bfb9dd02:SEM_0004"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      },
+      {
+        "id": "E02",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1021/acs.est.5c06682",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "oyster aquaculture can serve as an effective complementary strategy to remove nutrients and combat oxygen depletion",
+            "source_pdf": "10.1021_acs.est.5c06682.pdf",
+            "source_pdf_sha256": "078adcc3b71d6e88a8a9e5c583488cbd272d168e16ca29a1f4b51db567bd75f3",
+            "semantic_chunk_ids": [
+              "document_10_1021_acs_est_5c06682_aec8bfb9dd02:SEM_0004"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      },
+      {
+        "id": "E03",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.3390/fishes9120490",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "tail water from a zero-water-exchange aquaculture of whiteleg shrimp",
+            "source_pdf": "10.3390_fishes9120490.pdf",
+            "source_pdf_sha256": "c3ec02dbe871bd50b5c261404a8ab209744c87a0b1a25b1c0d4fde59dec52f26",
+            "semantic_chunk_ids": [
+              "document_10_3390_fishes9120490_28fd17c4f44a:SEM_0003"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      },
+      {
+        "id": "E04",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.3390/fishes9120490",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "The removal rates of phosphate and total phosphorus in the fish–algae group were 26.3% and 20.8%, respectively",
+            "source_pdf": "10.3390_fishes9120490.pdf",
+            "source_pdf_sha256": "c3ec02dbe871bd50b5c261404a8ab209744c87a0b1a25b1c0d4fde59dec52f26",
+            "semantic_chunk_ids": [
+              "document_10_3390_fishes9120490_28fd17c4f44a:SEM_0003"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": "P003",
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đối chiếu từng trích đoạn trên trang PDF gốc; cách diễn giải nhiều đoạn cần rà độc lập trước khi khóa bộ."
+  },
+  {
+    "id": "Q0016",
+    "question": "How do the estuary and shrimp-effluent studies differ in setting and in their evidence for using cultured organisms to remove nutrients?",
+    "category": "F",
+    "language": "en",
+    "difficulty": "hard",
+    "split": "test",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "The estuary–shelf study combined field measurements with physical–biogeochemical modeling and evaluated oyster farming as complementary nutrient and hypoxia mitigation under climate scenarios. The zero-exchange marine shrimp effluent study tested tilapia and Spirulina and reported 26.3% phosphate and 20.8% total phosphorus removal in the combined group.",
+    "required_facts": [
+      "Cửa sông: đo thực địa + mô hình, nuôi hàu giảm dinh dưỡng và thiếu oxy / estuary: field + model, oysters as complementary mitigation",
+      "Nước thải tôm không thay nước: cá rô phi + Spirulina, phosphate 26.3% và P tổng 20.8% / shrimp effluent: tilapia + Spirulina, phosphate 26.3% and total P 20.8%"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1021/acs.est.5c06682",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "combine field measurements with a coast-resolved physical- biogeochemical model",
+            "source_pdf": "10.1021_acs.est.5c06682.pdf",
+            "source_pdf_sha256": "078adcc3b71d6e88a8a9e5c583488cbd272d168e16ca29a1f4b51db567bd75f3",
+            "semantic_chunk_ids": [
+              "document_10_1021_acs_est_5c06682_aec8bfb9dd02:SEM_0004"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      },
+      {
+        "id": "E02",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1021/acs.est.5c06682",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "oyster aquaculture can serve as an effective complementary strategy to remove nutrients and combat oxygen depletion",
+            "source_pdf": "10.1021_acs.est.5c06682.pdf",
+            "source_pdf_sha256": "078adcc3b71d6e88a8a9e5c583488cbd272d168e16ca29a1f4b51db567bd75f3",
+            "semantic_chunk_ids": [
+              "document_10_1021_acs_est_5c06682_aec8bfb9dd02:SEM_0004"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      },
+      {
+        "id": "E03",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.3390/fishes9120490",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "tail water from a zero-water-exchange aquaculture of whiteleg shrimp",
+            "source_pdf": "10.3390_fishes9120490.pdf",
+            "source_pdf_sha256": "c3ec02dbe871bd50b5c261404a8ab209744c87a0b1a25b1c0d4fde59dec52f26",
+            "semantic_chunk_ids": [
+              "document_10_3390_fishes9120490_28fd17c4f44a:SEM_0003"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      },
+      {
+        "id": "E04",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.3390/fishes9120490",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "The removal rates of phosphate and total phosphorus in the fish–algae group were 26.3% and 20.8%, respectively",
+            "source_pdf": "10.3390_fishes9120490.pdf",
+            "source_pdf_sha256": "c3ec02dbe871bd50b5c261404a8ab209744c87a0b1a25b1c0d4fde59dec52f26",
+            "semantic_chunk_ids": [
+              "document_10_3390_fishes9120490_28fd17c4f44a:SEM_0003"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": "P003",
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đối chiếu từng trích đoạn trên trang PDF gốc; cách diễn giải nhiều đoạn cần rà độc lập trước khi khóa bộ."
+  },
+  {
+    "id": "Q0017",
+    "question": "Với cá Schizopygopsis younghusbandi, hệ nào dẫn đầu về tăng trưởng và những hệ nào dẫn đầu về tỷ lệ sống?",
+    "category": "G",
+    "language": "vi",
+    "difficulty": "medium",
+    "split": "validation",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "Hệ tuần hoàn RC có khối lượng cuối, tỷ lệ tăng khối lượng và tốc độ tăng trưởng riêng cao nhất (p < 0,05). Tỷ lệ sống cao nhất ở hệ sông và RC, thấp nhất ở hệ ao (p < 0,05).",
+    "required_facts": [
+      "RC dẫn đầu ba chỉ tiêu tăng trưởng (p < 0,05)",
+      "Sông và RC có tỷ lệ sống cao nhất, ao thấp nhất (p < 0,05)"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.3390/microorganisms14040925",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "the highest final body weight, weight gain rate, and specific growth rate (p < 0.05), while survival rates were highest in the river and RC groups and lowest in ponds (p < 0.05)",
+            "source_pdf": "10.3390_microorganisms14040925.pdf",
+            "source_pdf_sha256": "046b77856d70095ff2697b6b37af355b63e56c31441435917fcd12c636b38470",
+            "semantic_chunk_ids": [
+              "document_10_3390_microorganisms14040925_e287d647c1a6:SEM_0003"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": null,
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đã đối chiếu câu trả lời với phần văn bản của trang PDF gốc. Bằng chứng lấy từ câu văn."
+  },
+  {
+    "id": "Q0018",
+    "question": "Trong thử nghiệm atrazine 96 giờ, tác động quan sát được ở hàu miền Đông và tôm mysid khác nhau thế nào?",
+    "category": "G",
+    "language": "vi",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_behavior": "answer",
+    "gold_answer": "Hàu không chết ở nồng độ đến 17 mg hoạt chất/L, nhưng tăng trưởng vỏ giảm. Tôm mysid có tử vong ở các nghiệm thức 1,7–6,4 mg hoạt chất/L. Hai kết quả mô tả các chỉ tiêu khác nhau.",
+    "required_facts": [
+      "Hàu không chết đến 17 mg hoạt chất/L nhưng tăng trưởng vỏ giảm",
+      "Tôm mysid có tử vong ở các nghiệm thức 1,7, 2,4, 3,6 và 6,4 mg hoạt chất/L"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1007/s11270-021-05075-6",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "No oyster mortality was observed following 96-h exposure to up to 17 mg a.i./L, but shell growth was reduced",
+            "source_pdf": "10.1007_s11270-021-05075-6.pdf",
+            "source_pdf_sha256": "583bc0d70f9ef54c6a3e862cfa74d0fedfe1b87f9699939cf93981f053d1be18",
+            "semantic_chunk_ids": [
+              "document_10_1007_s11270_021_05075_6_57a1441035f5:SEM_0001"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      },
+      {
+        "id": "E02",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.1007/s11270-021-05075-6",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "In the 96-h Mysid test, mortality rates of 5 to 70% were observed in 1.7, 2.4, 3.6, and 6.4 mg a.i./L treatments",
+            "source_pdf": "10.1007_s11270-021-05075-6.pdf",
+            "source_pdf_sha256": "583bc0d70f9ef54c6a3e862cfa74d0fedfe1b87f9699939cf93981f053d1be18",
+            "semantic_chunk_ids": [
+              "document_10_1007_s11270_021_05075_6_57a1441035f5:SEM_0001"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": null,
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đã đối chiếu câu trả lời với phần văn bản của trang PDF gốc. Bằng chứng lấy từ câu văn."
+  },
+  {
+    "id": "Q0019",
+    "question": "Hệ tuần hoàn nuôi con nào tăng trưởng tốt hơn vậy?",
+    "category": "H",
+    "language": "vi",
+    "difficulty": "medium",
+    "split": "development",
+    "answerable": false,
+    "expected_behavior": "clarify",
+    "gold_answer": "Bạn đang hỏi về hệ tuần hoàn trong nghiên cứu nào, và muốn so sánh với hệ nuôi nào? Ví dụ, tài liệu có cả nghiên cứu cá da trơn châu Âu và cá Schizopygopsis younghusbandi.",
+    "required_facts": [
+      "Yêu cầu xác định nghiên cứu hoặc loài, và hệ dùng để so sánh"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": false,
+        "alternatives": [
+          {
+            "doi": "10.3390/life13061282",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "no signiﬁcant differences were found for growth parameters",
+            "source_pdf": "10.3390_life13061282.pdf",
+            "source_pdf_sha256": "dcb911072f4ea09df614ce7f8c093a14eb9e5e6bee87d541f01670f8cbe2a4f7",
+            "semantic_chunk_ids": [
+              "document_10_3390_life13061282_66b4defc341c:SEM_0003"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      },
+      {
+        "id": "E02",
+        "required_for_full_answer": false,
+        "alternatives": [
+          {
+            "doi": "10.3390/microorganisms14040925",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "the highest final body weight, weight gain rate, and specific growth rate",
+            "source_pdf": "10.3390_microorganisms14040925.pdf",
+            "source_pdf_sha256": "046b77856d70095ff2697b6b37af355b63e56c31441435917fcd12c636b38470",
+            "semantic_chunk_ids": [
+              "document_10_3390_microorganisms14040925_e287d647c1a6:SEM_0003"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": null,
+    "verification_status": "VERIFIED",
+    "verification_notes": "Hai PDF gốc xác nhận có nhiều nghiên cứu phù hợp; các trích đoạn chỉ minh họa sự nhập nhằng."
+  },
+  {
+    "id": "Q0020",
+    "question": "Since dissolved oxygen met the cited standards at every Cirata cage site, what water quality concern did the authors identify?",
+    "category": "H",
+    "language": "en",
+    "difficulty": "medium",
+    "split": "test",
+    "answerable": true,
+    "expected_behavior": "correct_premise",
+    "gold_answer": "The premise is incorrect. Dissolved oxygen did not consistently meet the cited requirements and ranged from 2.9 to 4.1 mg/L. The authors identified potential stress and mortality.",
+    "required_facts": [
+      "Correct the all-sites compliance premise",
+      "DO 2.9–4.1 mg/L",
+      "Potential stress and mortality"
+    ],
+    "gold_evidence_groups": [
+      {
+        "id": "E01",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.9734/ajfar/2026/v28i101176",
+            "pdf_page": 5,
+            "section": "Results — Water Quality",
+            "excerpt": "dissolved oxygen (DO) did not consistently meet the stated requirements",
+            "source_pdf": "10.9734_ajfar_2026_v28i101176.pdf",
+            "source_pdf_sha256": "b36c5d67fdfe6050bd529489c3a630026ea81d7c7dc65920b44e7d85e646679e",
+            "semantic_chunk_ids": [
+              "document_10_9734_ajfar_2026_v28i101176_58a10dcbf172:SEM_0021"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      },
+      {
+        "id": "E02",
+        "required_for_full_answer": true,
+        "alternatives": [
+          {
+            "doi": "10.9734/ajfar/2026/v28i101176",
+            "pdf_page": 1,
+            "section": "Abstract",
+            "excerpt": "dissolved oxygen (DO) concentrations (2.9–4.1 mg/L) raised concerns about potential stress and mortality",
+            "source_pdf": "10.9734_ajfar_2026_v28i101176.pdf",
+            "source_pdf_sha256": "b36c5d67fdfe6050bd529489c3a630026ea81d7c7dc65920b44e7d85e646679e",
+            "semantic_chunk_ids": [
+              "document_10_9734_ajfar_2026_v28i101176_58a10dcbf172:SEM_0004"
+            ],
+            "indexed_chunk_ids": null,
+            "coverage_status": null,
+            "coverage_verification": "live_index_unavailable"
+          }
+        ]
+      }
+    ],
+    "pair_id": null,
+    "verification_status": "VERIFIED",
+    "verification_notes": "Đối chiếu từng trích đoạn trên trang PDF gốc; cách diễn giải nhiều đoạn cần rà độc lập trước khi khóa bộ."
+  }
+]

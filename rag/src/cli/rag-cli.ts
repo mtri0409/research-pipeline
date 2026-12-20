@@ -4,7 +4,9 @@ import { createInterface } from "node:readline";
 import { parseArgs } from "node:util";
 import { fileURLToPath } from "node:url";
 import { DrizzleQueryError } from "drizzle-orm/errors";
-import { searchHit, type GenerationTrace, type RagAnswer } from "../server/rag/rag.ts";
+import { appendChatTurn, contextLog, retrievalLog } from "../server/rag/chat-log.ts";
+import { defaultGeneration } from "../server/rag/rag-generation.ts";
+import { defaultContextPolicy, ragSettings, searchHit, type GenerationTrace, type RagAnswer } from "../server/rag/rag.ts";
 import { embeddingModel } from "../server/rag/schema.ts";
 import { coverageRetrieval } from "../server/rag/rag-retrieval.ts";
 import { createRagService } from "../server/rag/rag-service.ts";
@@ -24,7 +26,16 @@ async function main() {
   }
   const question = positionals.join(" ").trim();
   const notices: string[] = [];
+  const sessionId = randomUUID();
   const service = createRagService((notice) => notices.push(notice.message));
+  const config = {
+    generationProfile: defaultGeneration.profile,
+    validateQuantities: defaultGeneration.validateQuantities,
+    contextPolicy: defaultContextPolicy,
+    generationParameters: ragSettings.generationParameters,
+    queryModel: service.queryModel,
+    models: service.models,
+  };
 
   async function answer(input: string, interactive: boolean) {
     const started = performance.now();
@@ -33,15 +44,28 @@ async function main() {
       keywords: values.keywords, rankingPolicy: values.rerank ? coverageRetrieval : undefined,
     });
     if (search.queryPlan.warning && !values.debug) console.error(search.queryPlan.warning);
+    const retrieval = retrievalLog(search);
     const traces: Record<string, GenerationTrace> = { Ollama: {}, OpenRouter: {}, Puter: {} };
     const qwenTrace = traces.Ollama;
     try {
       if (values["search-only"]) {
-        console.log(JSON.stringify(search.passages.slice(0, 6).map(searchHit), null, 2));
+        const ambiguity = search.queryPlan.understanding?.ambiguity;
+        const output = ambiguity?.status === "clarify"
+          ? { status: "needs_clarification", clarification: ambiguity.question }
+          : search.passages.slice(0, 6).map(searchHit);
+        console.log(JSON.stringify(output, null, 2));
       } else {
         const answers = await service.generate(input, search, traces);
+        await appendChatTurn({
+          sessionId, source: "cli", question: input, latency: { totalMs: performance.now() - started },
+          config, retrieval, context: contextLog(traces), answers,
+        });
         if (interactive) {
           for (const result of answers) {
+            if (result.status === "needs_clarification") {
+              console.log(result.clarification);
+              continue;
+            }
             console.log(`\n${result.model}`);
             if (result.status === "error") console.log(`Lỗi generation: ${result.error}\n`);
             else printAnswer(result);
@@ -51,6 +75,13 @@ async function main() {
           if (answers.every(({ status }) => status === "error")) process.exitCode = 1;
         }
       }
+    } catch (error) {
+      await appendChatTurn({
+        sessionId, source: "cli", question: input, latency: { totalMs: performance.now() - started },
+        config, retrieval, context: contextLog(traces),
+        error: error instanceof Error ? error.message : String(error),
+      });
+      throw error;
     } finally {
       if (values.debug) {
         const directory = new URL(`../../../debug/${randomUUID()}/`, import.meta.url);

@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { AlertTriangle, ArrowLeft, CircleHelp, ShieldAlert } from "lucide-react";
-import { useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Action, Actions } from "../components/ai-elements/actions.tsx";
 import {
   Conversation,
@@ -37,15 +37,21 @@ function newId() {
 }
 
 function ChatPage() {
+  const [sessionId] = useState(() => newId());
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [input, setInput] = useState("");
   const [status, setStatus] = useState<"ready" | "submitted">("ready");
   const [inputError, setInputError] = useState<string>();
+  const [simulation, setSimulation] = useState<{ completed: number; total: number; running: boolean; error?: string }>();
+  const simulationController = useRef<AbortController | null>(null);
+  const sending = useRef(false);
+
+  useEffect(() => () => simulationController.current?.abort(), []);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const question = input.trim();
-    if (!question || status === "submitted") return;
+    if (!question || sending.current || simulationController.current) return;
     if (new TextEncoder().encode(question).length > maxQuestionBytes) {
       setInputError(`Câu hỏi tối đa ${maxQuestionBytes.toLocaleString("vi-VN")} byte UTF-8.`);
       return;
@@ -53,6 +59,11 @@ function ChatPage() {
 
     setInputError(undefined);
     setInput("");
+    await sendQuestion(question, sessionId);
+  }
+
+  async function sendQuestion(question: string, requestSessionId: string, signal?: AbortSignal) {
+    sending.current = true;
     setStatus("submitted");
     setMessages((current) => [...current, { id: newId(), role: "user", content: question }]);
 
@@ -60,7 +71,8 @@ function ChatPage() {
       const response = await fetch("/api/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ question }),
+        body: JSON.stringify({ question, sessionId: requestSessionId }),
+        signal,
       });
       let data: ChatResponse | undefined;
       try {
@@ -68,6 +80,7 @@ function ChatPage() {
       } catch {
         data = undefined;
       }
+      if (signal?.aborted) return;
       if (!response.ok) {
         const error = data && "error" in data ? data.error : `Máy chủ trả về HTTP ${response.status}.`;
         setMessages((current) => [...current, { id: newId(), role: "assistant", error }]);
@@ -82,6 +95,7 @@ function ChatPage() {
       }
       setMessages((current) => [...current, { id: newId(), role: "assistant", answers: data.answers }]);
     } catch {
+      if (signal?.aborted) return;
       setMessages((current) => [
         ...current,
         {
@@ -91,7 +105,37 @@ function ChatPage() {
         },
       ]);
     } finally {
+      sending.current = false;
       setStatus("ready");
+    }
+  }
+
+  async function runChatSimulation() {
+    if (sending.current || simulationController.current) return;
+    const controller = new AbortController();
+    const runSessionId = newId();
+    simulationController.current = controller;
+    setSimulation({ completed: 0, total: 200, running: true });
+    try {
+      const { default: dataset } = await import("../../benchmarks/benchmark_200/benchmark_200.json");
+      const encoder = new TextEncoder();
+      if (dataset.length !== 200 || dataset.some(({ question }) => !question.trim() || encoder.encode(question).length > maxQuestionBytes)) {
+        throw new Error("Bộ mô phỏng phải có đúng 200 câu hỏi hợp lệ.");
+      }
+      for (const [index, { question }] of dataset.entries()) {
+        if (controller.signal.aborted) break;
+        await sendQuestion(question, runSessionId, controller.signal);
+        if (controller.signal.aborted) break;
+        setSimulation({ completed: index + 1, total: dataset.length, running: true });
+      }
+    } catch (error) {
+      setSimulation((current) => current && {
+        ...current,
+        error: error instanceof Error ? error.message : "Không tải được bộ câu hỏi.",
+      });
+    } finally {
+      simulationController.current = null;
+      setSimulation((current) => current && { ...current, running: false });
     }
   }
 
@@ -160,6 +204,22 @@ function ChatPage() {
 
       <div className="border-t border-border bg-background">
         <div className="mx-auto w-full max-w-3xl px-4 py-3 sm:px-6">
+          <div className="mb-2 flex flex-wrap items-center gap-2">
+            {simulation?.running ? (
+              <Button type="button" variant="outline" size="sm" onClick={() => simulationController.current?.abort()}>
+                Dừng mô phỏng
+              </Button>
+            ) : (
+              <Button type="button" variant="outline" size="sm" disabled={status === "submitted"} onClick={runChatSimulation}>
+                Chạy mô phỏng 200 câu
+              </Button>
+            )}
+            {simulation ? (
+              <span className="text-xs text-muted-foreground" role="status">
+                {simulation.error ?? `Đã xử lý ${simulation.completed}/${simulation.total} câu`}
+              </span>
+            ) : null}
+          </div>
           <PromptInput onSubmit={submit} aria-label="Gửi câu hỏi tới kho tri thức">
             <PromptInputTextarea
               value={input}
@@ -169,7 +229,7 @@ function ChatPage() {
               }}
               placeholder="Nhập câu hỏi về tài liệu trong kho tri thức…"
               aria-label="Câu hỏi"
-              disabled={status === "submitted"}
+              disabled={status === "submitted" || simulation?.running}
             />
             <PromptInputFooter>
               <span className="px-1 text-[11px] text-muted-foreground">
@@ -177,7 +237,7 @@ function ChatPage() {
               </span>
               <PromptInputSubmit
                 status={status === "submitted" ? "submitted" : "ready"}
-                disabled={!input.trim()}
+                disabled={!input.trim() || simulation?.running}
               />
             </PromptInputFooter>
           </PromptInput>
@@ -208,7 +268,11 @@ function ErrorNotice({ message }: { message: string }) {
 }
 
 function AnswerGroup({ answers }: { answers: ChatAnswer[] }) {
-  const completed = answers.filter((answer): answer is CompletedAnswer => answer.status !== "error");
+  const clarification = answers.find((answer) => answer.status === "needs_clarification");
+  if (clarification) return <p className="text-sm leading-6">{clarification.clarification}</p>;
+
+  const completed = answers.filter((answer): answer is CompletedAnswer =>
+    answer.status === "answered" || answer.status === "insufficient_evidence");
   const failed = answers.filter((answer): answer is FailedAnswer => answer.status === "error");
 
   if (!completed.length) {
