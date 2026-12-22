@@ -1,7 +1,8 @@
 import { randomUUID } from "node:crypto";
 import { existsSync } from "node:fs";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
+import simulationQuestions from "../../../benchmarks/benchmark_100/questions.json";
 import type { GenerationTrace, Passage } from "./rag.ts";
 
 export type ChatLogSource = "web" | "cli";
@@ -83,6 +84,29 @@ export function contextLog(traces: Record<string, GenerationTrace>) {
 
 const sessionIdPattern = /^[A-Za-z0-9_-]{1,100}$/;
 const writeQueues = new Map<string, Promise<void>>();
+const simulationQueues = new Map<string, Promise<unknown>>();
+
+export async function withSimulationSession<T>(sessionId: string, handler: () => Promise<T>): Promise<T> {
+  const previous = simulationQueues.get(sessionId);
+  const current = (previous ?? Promise.resolve()).catch(() => undefined).then(handler);
+  simulationQueues.set(sessionId, current);
+  try {
+    return await current;
+  } finally {
+    if (simulationQueues.get(sessionId) === current) simulationQueues.delete(sessionId);
+  }
+}
+
+export async function readSimulationCheckpoint(sessionId: string) {
+  if (!sessionIdPattern.test(sessionId)) throw new Error("Invalid simulation session ID");
+  const log = await readLog(join(chatLogDirectory(), `${sessionId}.json`));
+  const turns = log?.turns ?? [];
+  if (turns.length > simulationQuestions.length ||
+      turns.some((turn, index) => turn.source !== "web" || turn.question !== simulationQuestions[index])) {
+    return undefined;
+  }
+  return { completed: turns.length, total: simulationQuestions.length };
+}
 
 export function resolveSessionId(value?: string | null) {
   const trimmed = value?.trim();
@@ -140,7 +164,14 @@ async function writeTurn(file: string, sessionId: string, input: ChatLogInput) {
     ...(input.answers ? { answers: input.answers } : {}),
     ...(input.error ? { error: input.error } : {}),
   });
-  await writeFile(file, `${JSON.stringify(log, null, 2)}\n`, "utf8");
+  const temporaryFile = `${file}.${randomUUID()}.tmp`;
+  try {
+    await writeFile(temporaryFile, `${JSON.stringify(log, null, 2)}\n`, "utf8");
+    await rename(temporaryFile, file);
+  } catch (error) {
+    await rm(temporaryFile, { force: true }).catch(() => undefined);
+    throw error;
+  }
 }
 
 async function readLog(file: string): Promise<ChatLogFile | undefined> {

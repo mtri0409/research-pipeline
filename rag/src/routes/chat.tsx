@@ -31,6 +31,31 @@ type CompletedAnswer = Extract<ChatAnswer, { status: "answered" | "insufficient_
 type FailedAnswer = Extract<ChatAnswer, { status: "error" }>;
 
 const maxQuestionBytes = 1500;
+const simulationQuestionCount = 100;
+
+async function loadSimulationCheckpoint(sessionId: string, signal: AbortSignal) {
+  const response = await fetch(`/api/chat?simulation=${encodeURIComponent(sessionId)}`, { signal });
+  if (response.status === 409) return null;
+  if (!response.ok) {
+    const result = await response.json().catch(() => undefined) as { error?: string } | undefined;
+    throw new Error(result?.error ?? "Không đọc được checkpoint mô phỏng.");
+  }
+  const checkpoint = await response.json() as { completed: number; total: number };
+  if (checkpoint.total !== simulationQuestionCount || !Number.isInteger(checkpoint.completed) ||
+      checkpoint.completed < 0 || checkpoint.completed > checkpoint.total) {
+    throw new Error("Checkpoint mô phỏng không hợp lệ.");
+  }
+  return checkpoint.completed;
+}
+
+function removeSimulationResumeLink(sessionId: string) {
+  const address = new URL(window.location.href);
+  if (address.searchParams.get("resume") !== sessionId) return;
+  address.searchParams.delete("resume");
+  window.history.replaceState(window.history.state, "", address);
+}
+
+const incompatibleSimulationNotice = "Phiên đã lưu dùng danh sách câu hỏi khác. Bấm Chạy mô phỏng 100 câu để mở phiên mới.";
 
 function newId() {
   return globalThis.crypto?.randomUUID?.() ?? `${Date.now()}-${Math.random().toString(36).slice(2)}`;
@@ -43,10 +68,44 @@ function ChatPage() {
   const [status, setStatus] = useState<"ready" | "submitted">("ready");
   const [inputError, setInputError] = useState<string>();
   const [simulation, setSimulation] = useState<{ completed: number; total: number; running: boolean; error?: string }>();
+  const [simulationSessionId, setSimulationSessionId] = useState<string>();
+  const [loadingCheckpoint, setLoadingCheckpoint] = useState(true);
   const simulationController = useRef<AbortController | null>(null);
   const sending = useRef(false);
+  const resumableSessionId = simulation?.completed === simulationQuestionCount ? undefined : simulationSessionId;
+  const simulationDisabled = loadingCheckpoint || status === "submitted";
 
-  useEffect(() => () => simulationController.current?.abort(), []);
+  useEffect(() => {
+    const controller = new AbortController();
+    const savedSessionId = new URL(window.location.href).searchParams.get("resume");
+    if (savedSessionId) {
+      setSimulationSessionId(savedSessionId);
+      void loadSimulationCheckpoint(savedSessionId, controller.signal)
+        .then((completed) => {
+          if (controller.signal.aborted) return;
+          if (completed === null) {
+            removeSimulationResumeLink(savedSessionId);
+            setSimulationSessionId(undefined);
+            setSimulation({ completed: 0, total: simulationQuestionCount, running: false, error: incompatibleSimulationNotice });
+            return;
+          }
+          setSimulation({ completed, total: simulationQuestionCount, running: false });
+        })
+        .catch((error: unknown) => {
+          if (!controller.signal.aborted) setSimulation({
+            completed: 0, total: simulationQuestionCount, running: false,
+            error: error instanceof Error ? error.message : "Không đọc được checkpoint mô phỏng.",
+          });
+        })
+        .finally(() => { if (!controller.signal.aborted) setLoadingCheckpoint(false); });
+    } else {
+      setLoadingCheckpoint(false);
+    }
+    return () => {
+      controller.abort();
+      simulationController.current?.abort();
+    };
+  }, []);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -62,7 +121,7 @@ function ChatPage() {
     await sendQuestion(question, sessionId);
   }
 
-  async function sendQuestion(question: string, requestSessionId: string, signal?: AbortSignal) {
+  async function sendQuestion(question: string, requestSessionId: string, signal?: AbortSignal, simulationIndex?: number) {
     sending.current = true;
     setStatus("submitted");
     setMessages((current) => [...current, { id: newId(), role: "user", content: question }]);
@@ -71,7 +130,7 @@ function ChatPage() {
       const response = await fetch("/api/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ question, sessionId: requestSessionId }),
+        body: JSON.stringify({ question, sessionId: requestSessionId, simulationIndex }),
         signal,
       });
       let data: ChatResponse | undefined;
@@ -81,10 +140,14 @@ function ChatPage() {
         data = undefined;
       }
       if (signal?.aborted) return;
+      const completedHeader = response.headers.get("X-Simulation-Completed");
+      const completed = completedHeader === null ? undefined : Number(completedHeader);
       if (!response.ok) {
         const error = data && "error" in data ? data.error : `Máy chủ trả về HTTP ${response.status}.`;
-        setMessages((current) => [...current, { id: newId(), role: "assistant", error }]);
-        return;
+        setMessages((current) => [...current, data && "answers" in data
+          ? { id: newId(), role: "assistant", answers: data.answers }
+          : { id: newId(), role: "assistant", error }]);
+        return completed;
       }
       if (!data || !("answers" in data)) {
         setMessages((current) => [
@@ -94,6 +157,7 @@ function ChatPage() {
         return;
       }
       setMessages((current) => [...current, { id: newId(), role: "assistant", answers: data.answers }]);
+      return completed;
     } catch {
       if (signal?.aborted) return;
       setMessages((current) => [
@@ -110,26 +174,46 @@ function ChatPage() {
     }
   }
 
-  async function runChatSimulation() {
-    if (sending.current || simulationController.current) return;
+  async function runChatSimulation(action: "resume" | "restart") {
+    if (loadingCheckpoint || sending.current || simulationController.current) return;
     const controller = new AbortController();
-    const runSessionId = newId();
+    const resumeId = action === "resume" ? resumableSessionId : undefined;
+    const runSessionId = resumeId ?? newId();
     simulationController.current = controller;
-    setSimulation({ completed: 0, total: 200, running: true });
+    setSimulation({ completed: resumeId ? simulation?.completed ?? 0 : 0, total: simulationQuestionCount, running: true });
     try {
-      const { default: dataset } = await import("../../benchmarks/benchmark_200/benchmark_200.json");
+      const address = new URL(window.location.href);
+      address.searchParams.set("resume", runSessionId);
+      window.history.replaceState(window.history.state, "", address);
+      setSimulationSessionId(runSessionId);
+      const { default: questions } = await import("../../benchmarks/benchmark_100/questions.json");
       const encoder = new TextEncoder();
-      if (dataset.length !== 200 || dataset.some(({ question }) => !question.trim() || encoder.encode(question).length > maxQuestionBytes)) {
-        throw new Error("Bộ mô phỏng phải có đúng 200 câu hỏi hợp lệ.");
+      if (
+        questions.length !== simulationQuestionCount ||
+        questions.some((question) => !question.trim() || encoder.encode(question).length > maxQuestionBytes)
+      ) {
+        throw new Error(`Bộ mô phỏng phải có đúng ${simulationQuestionCount} câu hỏi hợp lệ.`);
       }
-      for (const [index, { question }] of dataset.entries()) {
+      let index = resumeId ? await loadSimulationCheckpoint(resumeId, controller.signal) : 0;
+      if (controller.signal.aborted) return;
+      if (index === null) {
+        removeSimulationResumeLink(runSessionId);
+        setSimulationSessionId(undefined);
+        setSimulation({ completed: 0, total: simulationQuestionCount, running: false, error: incompatibleSimulationNotice });
+        return;
+      }
+      setSimulation({ completed: index, total: questions.length, running: true });
+      while (index < questions.length && !controller.signal.aborted) {
+        const completed = await sendQuestion(questions[index], runSessionId, controller.signal, index);
         if (controller.signal.aborted) break;
-        await sendQuestion(question, runSessionId, controller.signal);
-        if (controller.signal.aborted) break;
-        setSimulation({ completed: index + 1, total: dataset.length, running: true });
+        if (completed === undefined || !Number.isInteger(completed) || completed <= index || completed > questions.length) {
+          throw new Error(`Câu ${index + 1} chưa được xác nhận lưu. Bấm Tiếp tục để đọc lại checkpoint.`);
+        }
+        index = completed;
+        setSimulation({ completed: index, total: questions.length, running: true });
       }
     } catch (error) {
-      setSimulation((current) => current && {
+      if (!controller.signal.aborted) setSimulation((current) => current && {
         ...current,
         error: error instanceof Error ? error.message : "Không tải được bộ câu hỏi.",
       });
@@ -210,9 +294,17 @@ function ChatPage() {
                 Dừng mô phỏng
               </Button>
             ) : (
-              <Button type="button" variant="outline" size="sm" disabled={status === "submitted"} onClick={runChatSimulation}>
-                Chạy mô phỏng 200 câu
-              </Button>
+              <>
+                <Button type="button" variant="outline" size="sm" disabled={simulationDisabled} onClick={() => void runChatSimulation("resume")}>
+                  {loadingCheckpoint ? "Đang đọc checkpoint…" : resumableSessionId
+                    ? "Tiếp tục mô phỏng" : `Chạy mô phỏng ${simulationQuestionCount} câu`}
+                </Button>
+                {resumableSessionId && !loadingCheckpoint && (
+                  <Button type="button" variant="outline" size="sm" disabled={simulationDisabled} onClick={() => void runChatSimulation("restart")}>
+                    Chạy lại từ đầu
+                  </Button>
+                )}
+              </>
             )}
             {simulation ? (
               <span className="text-xs text-muted-foreground" role="status">
